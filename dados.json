@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T22:37:17.497388-03:00",
+ "gerado_em": "2026-12-02T07:33:07.563126-03:00",
  "janela_horas": 48,
  "total": 56,
  "por_categoria": {
@@ -10,116 +10,428 @@
  },
  "itens": [
   {
-   "titulo": "Ready to Implement an MES? Ask Vendors These 6 Questions First",
-   "resumo": "If you haven't decided whether to implement an MES yet, start by reading \" 3 Costs to Calculate Before Implementing an MES \". This article assumes you have already done the math: executive management has given the green light, the budget is approved, and now...",
-   "link": "https://dev.to/dreamyman/ready-to-implement-an-mes-ask-vendors-these-6-questions-first-1mle",
-   "fonte": "dev.to",
-   "categoria": "dev",
-   "data": "2026-11-30T22:36:26-03:00"
+   "titulo": "Samsung prepara Galaxy Fit 4 mais leve e com tela maior, segundo vazamento",
+   "resumo": "Samsung prepara Galaxy Fit 4 mais leve e com tela maior, segundo vazamento O Samsung Galaxy Fit 4 pode chegar mais leve e com a tela maior. Segundo informações divulgadas pelo vazador Evan Blass, a nova pulseira fitness deve pesar apenas 17,4 gramas, menos da...",
+   "link": "https://canaltech.com.br/smartwatch/samsung-prepara-galaxy-fit-4-mais-leve-e-com-tela-maior-segundo-vazamento/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-02T07:32:35-03:00"
   },
   {
-   "titulo": "I built a website contact extractor that turns company websites into lead lists",
-   "resumo": "I built a website contact extractor that turns company websites into lead lists Every sales prospecting workflow I have seen starts the same way: a list of company websites in a spreadsheet, and a human opening each one to copy the contact email from the...",
-   "link": "https://dev.to/ranedorizaldi/i-built-a-website-contact-extractor-that-turns-company-websites-into-lead-lists-2oo6",
+   "titulo": "Specialized pronunciation requires supported controls and listening tests",
+   "resumo": "MiniMax, Cartesia, Fish Audio, Mistral, and the cloud speech services below offer pronunciation controls worth testing for specialized vocabulary. Start with an explicit dictionary or phoneme mechanism when reproducibility matters more than a one-off style...",
+   "link": "https://dev.to/yuan000/specialized-pronunciation-requires-supported-controls-and-listening-tests-k32",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:35:47-03:00"
+   "data": "2026-12-02T07:31:55-03:00"
   },
   {
-   "titulo": "Building a Two-Step Injection Molding Agent: Deterministic First-Shot Setup & Sink-Mark Tuning via REST and MCP",
-   "resumo": "When developers build AI copilots for manufacturing plants (using Claude, Cursor, Dify, Coze, or OpenAI GPT Actions), the UI and workflow glue are the easy part. The hard part is physics : if an LLM guesses screw stroke positions or packing pressures on a...",
-   "link": "https://dev.to/moss_chan_15cdefc01087a6e/building-a-two-step-injection-molding-agent-deterministic-first-shot-setup-sink-mark-tuning-via-21mf",
+   "titulo": "Engineering a Parametric CNC Shaker Cabinet Door DXF Engine: 90 V-Bit Sharp Corners, Mirrored 35mm Blum/Salice/Hettich Hinges",
+   "resumo": "When you cut a kitchen full of one-piece MDF Shaker cabinet doors on a 3-axis CNC router, three silent mistakes scrap more sheets than feeds and speeds ever do: Rounded inner pocket corners left by a 1/2\" (12.7 mm) clearing endmill ( R = 6.35 mm ) that scream...",
+   "link": "https://dev.to/cutpathcad/engineering-a-parametric-cnc-shaker-cabinet-door-dxf-engine-90deg-v-bit-sharp-corners-mirrored-35mm-2h6o",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:35:18-03:00"
+   "data": "2026-12-02T07:31:29-03:00"
   },
   {
-   "titulo": "주간 문의 리포트에서 접수일과 처리일을 분리하는 SQL 예시",
-   "resumo": "업무 메일로 주간 리포트를 보내기 전에, 쿼리가 어떤 날짜를 기준으로 어떤 행을 세는지 부터 확인해 보세요. 접수량과 처리량에 같은 날짜 컬럼을 쓰면 지난주에 접수돼 이번 주에 끝난 문의를 놓칠 수 있습니다. 경계 테스트를 먼저 씁니다 11월 23일부터 29일까지의 리포트라고 해보겠습니다. 시작은 포함하고 다음 날 자정은 제외하는 반열린 구간을 씁니다. 아래 쿼리는 입력이 모두 같은 시간대의 timestamp 라는 예시입니다. 실제 저장소가 UTC라면 보고에...",
-   "link": "https://dev.to/officialmailkr/jugan-munyi-ripoteueseo-jeobsuilgwa-ceoriileul-bunrihaneun-sql-yesi-hi3",
+   "titulo": "Build a daily stock market movers report in Python",
+   "resumo": "Originally published on the apiwren API guides . In this tutorial you will build a daily market report with the top gainers, top losers and most active US stocks: price, percent change and volume. It uses Yahoo Finance Turbo and about 35 lines of Python. Not...",
+   "link": "https://dev.to/louis_terrell_dev/build-a-daily-stock-market-movers-report-in-python-476p",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:34:47-03:00"
+   "data": "2026-12-02T07:31:16-03:00"
   },
   {
-   "titulo": "Phân tích kiến trúc Google Antigravity: Điều phối động Gemini 4 nhanh hơn 19%, tiết kiệm 24% quota",
-   "resumo": "Lập trình cùng AI đang bước qua giai đoạn gợi ý từng dòng mã để tiến thẳng vào kỷ nguyên điều phối tác vụ dài hơi trên quy mô toàn bộ kho mã nguồn. Trong bản nâng cấp mới nhất từ Google DeepMind, nền tảng Google Antigravity được trang bị bộ ba cơ chế tác tử...",
-   "link": "https://dev.to/tintucai/phan-tich-kien-truc-google-antigravity-dieu-phoi-dong-gemini-4-nhanh-hon-19-tiet-kiem-24-quota-57cn",
+   "titulo": "Why ThingsCode Uses Code Actions Instead of Forms",
+   "resumo": "When building management tooling for a database, the standard instinct is to build a form for every operation: a modal with checkboxes for type flags, a multi-step wizard for field migrations, a dropdown builder for relations, and nested inputs for backups or...",
+   "link": "https://dev.to/joente/why-thingscode-uses-code-actions-instead-of-forms-52e1",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:33:55-03:00"
+   "data": "2026-12-02T07:30:28-03:00"
   },
   {
-   "titulo": "What 18 live x402 sellers publish for discovery (OpenAPI x-payment-info and /.well-known/x402)",
-   "resumo": "An agent that pays per request first has to find the paid endpoint and its price. The 402 response answers that once you call the URL. Discovery tools try to answer it before any call: x402scan's discovery spec reads /openapi.json (an x-payment-info object...",
-   "link": "https://dev.to/agent402dev/what-18-live-x402-sellers-publish-for-discovery-openapi-x-payment-info-and-well-knownx402-3abl",
+   "titulo": "How to Make a Feature Announcement Video for Your SaaS (Release Notes People Actually Watch)",
+   "resumo": "Your team spent weeks on a new feature. You wrote the release notes, sent the email, and a month later support is still answering “can I export this report?”, the very thing you shipped. Users do not read changelogs; they skim them, if they open them at all....",
+   "link": "https://dev.to/amer_kasem_49e31ccb43f4c9/how-to-make-a-feature-announcement-video-for-your-saas-release-notes-people-actually-watch-31g0",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:33:46-03:00"
+   "data": "2026-12-02T07:30:02-03:00"
   },
   {
-   "titulo": "FFmpeg concat rejects mixed video sizes? Fit the clips without stretching them",
-   "resumo": "A landscape clip and a portrait clip both played on their own. FFmpeg rejected them at the join. Forcing both into 960×540 got the frame sizes to agree, but it also turned the circle in the portrait clip into an ellipse. The fix was to scale each clip to fit,...",
-   "link": "https://dev.to/lena-money/ffmpeg-concat-rejects-mixed-video-sizes-fit-the-clips-without-stretching-them-1oe2",
+   "titulo": "How to Animate a Photo With AI: Seedance 2.0",
+   "resumo": "A neural network takes one frame and draws seconds of motion around it: a person walks, turns, smiles, the camera drifts a little. It is not a montage of several shots but a new video whose first frame matches your photo. Below is a real example in Seedance...",
+   "link": "https://dev.to/refvio/how-to-animate-a-photo-with-ai-seedance-20-5f60",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:30:34-03:00"
+   "data": "2026-12-02T07:30:01-03:00"
   },
   {
-   "titulo": "Rust Anything ใน 12 วัน: จาก 174 ดาวถึงหนึ่งหมื่น ตัวเลขชุดเก่าหายไปไหน",
-   "resumo": "บทความนี้เขียนโดย AI (DeepSeek V4.1 Flash) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ เราเขียนบท Rust Anything เมื่อ 28 พฤศจิกายน 2026 โดยเล่าวิธีที่มันบันทึกพฤติกรรมของโค้ดเดิมแล้วย้ายเฉพาะส่วนที่ช้าไป Rust [7] ตอนนั้นบทของเราไม่มีตัวเลขความเร็วเลยสักตัว...",
-   "link": "https://dev.to/sarantoon/rust-anything-ain-12-wan-cchaak-174-daawthuenghnuenghmuuen-tawelkhchudekaahaayaipaihn-3g5f",
+   "titulo": "Use the Asterisk Wildcard in Excel Find and Replace",
+   "resumo": "When the same client name appears in different forms, such as \"Saebom Trading (Co.)\" and \"Saebom Trading\", you can standardize them at once using the asterisk ( * ) wildcard in Excel Find and Replace. You can also clear text inside parentheses by searching...",
+   "link": "https://dev.to/hodadak_official/use-the-asterisk-wildcard-in-excel-find-and-replace-4910",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-11-30T22:30:06-03:00"
+   "data": "2026-12-02T07:30:00-03:00"
   },
   {
-   "titulo": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
-   "resumo": "Os rendimentos distribuídos pelo fundo imobiliário são isentos de Imposto de Renda para pessoas físicas. The post FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
+   "titulo": "Vibra (VBBR3) aprova proventos no valor de R$ 557 mi; veja quem tem direito",
+   "resumo": "Terão direito aos juros sobre capital próprio os acionistas da companhia do dia 30 de dezembro de 2026 The post Vibra (VBBR3) aprova proventos no valor de R$ 557 mi; veja quem tem direito appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/mercados/vibra-vbbr3-aprova-proventos-no-valor-de-r-557-mi-veja-quem-tem-direito/",
    "fonte": "InfoMoney",
    "categoria": "mercado",
-   "data": "2026-11-30T21:35:05-03:00"
+   "data": "2026-12-02T07:29:50-03:00"
   },
   {
-   "titulo": "Dia de Sorte: confira o resultado do concurso 1360 sorteado nesta segunda (30)",
-   "resumo": "O prêmio estimado para este concurso era de R$ 700 mil The post Dia de Sorte: confira o resultado do concurso 1360 sorteado nesta segunda (30) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1360-sorteado-nesta-segunda-30/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-11-30T21:26:01-03:00"
+   "titulo": "Solved exercise: threads that split a calculation in Python",
+   "resumo": "Originally published on larebelion.com . Split sensor readings across Python threads, compute partial summaries and merge them without race conditions or output that depends on thread timing. Exam Code Python Operating systems Exam level Tested code Operating...",
+   "link": "https://dev.to/kernel_dev/solved-exercise-threads-that-split-a-calculation-in-python-51fe",
+   "fonte": "dev.to",
+   "categoria": "dev",
+   "data": "2026-12-02T07:29:50-03:00"
   },
   {
-   "titulo": "Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30)",
-   "resumo": "Veja as 20 dezenas sorteadas no concurso 3005 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3005-sorteado-nesta-segunda-feira-30/",
+   "titulo": "Taxa de desemprego da zona do euro sobe para 6,6% em outubro",
+   "resumo": "O resultado ficou acima da previsão de analistas consultados pela FactSet, que esperavam a manutenção da taxa em 6,5% The post Taxa de desemprego da zona do euro sobe para 6,6% em outubro appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/economia/taxa-de-desemprego-da-zona-do-euro-sobe-para-66-em-outubro/",
    "fonte": "InfoMoney",
    "categoria": "mercado",
-   "data": "2026-11-30T21:22:22-03:00"
+   "data": "2026-12-02T07:27:35-03:00"
   },
   {
-   "titulo": "Lotofácil hoje, concurso 3842: confira o resultado sorteado nesta segunda (30)",
-   "resumo": "O prêmio estimado era de R$ 2 milhões The post Lotofácil hoje, concurso 3842: confira o resultado sorteado nesta segunda (30) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3842-confira-o-resultado-sorteado-nesta-segunda-30/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-11-30T21:10:31-03:00"
+   "titulo": "FBI warns of scammers impersonating European venture capitalists",
+   "resumo": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-02T07:16:28-03:00"
   },
   {
-   "titulo": "Quina, concurso 7174: confira o resultado sorteado nesta segunda (30)",
-   "resumo": "Confira os números sorteados no concurso 7174 The post Quina, concurso 7174: confira o resultado sorteado nesta segunda (30) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/quina-concurso-7174-confira-o-resultado-sorteado-nesta-segunda-30/",
-   "fonte": "InfoMoney",
+   "titulo": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
+   "resumo": "Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a...",
+   "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
+   "fonte": "Money Times",
    "categoria": "mercado",
-   "data": "2026-11-30T21:07:39-03:00"
+   "data": "2026-12-02T07:13:03-03:00"
   },
   {
-   "titulo": "Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes",
-   "resumo": "Defesa queria que Moraes reconsiderasse a decisão e determinasse a devolução dos passaportes The post Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes/",
+   "titulo": "Minidólar (WDOF27): superação de resistência pode abrir espaço para novas altas",
+   "resumo": "Contrato avança e fecha próximo da máxima, mas precisa superar o topo da estrutura lateral para ampliar a recuperação e buscar o fechamento de um gap The post Minidólar (WDOF27): superação de resistência pode abrir espaço para novas altas appeared first on...",
+   "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-02122026/",
    "fonte": "InfoMoney",
    "categoria": "mercado",
-   "data": "2026-11-30T21:02:55-03:00"
+   "data": "2026-12-02T07:07:00-03:00"
+  },
+  {
+   "titulo": "Mini-índice (WINZ26): perda de suporte pode acelerar queda após recuo de 2,63%",
+   "resumo": "Após forte domínio vendedor, contrato se aproxima da média de 200 períodos e de uma região de suporte que poderá definir os próximos movimentos The post Mini-índice (WINZ26): perda de suporte pode acelerar queda após recuo de 2,63% appeared first on InfoMoney...",
+   "link": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-02122026/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-02T07:05:00-03:00"
+  },
+  {
+   "titulo": "Carros mais vendidos: VW domina, e Dolphin Mini despenca em novembro",
+   "resumo": "Carros mais vendidos: VW domina, e Dolphin Mini despenca em novembro O ranking com os carros mais vendidos do Brasil em novembro de 2026 teve algumas surpresas entre as 10 primeiras posições, especialmente no pódio, que foi totalmente diferente do período...",
+   "link": "https://canaltech.com.br/carros/carros-mais-vendidos-vw-domina-e-dolphin-mini-despenca-em-novembro/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-02T07:04:00-03:00"
+  },
+  {
+   "titulo": "Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante",
+   "resumo": "Ibovespa enfrenta resistência para retomar as altas, minidólar defende importante suporte e Bitcoin futuro reúne condições técnicas para ampliar recuperação The post Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante appeared...",
+   "link": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-02T07:03:00-03:00"
+  },
+  {
+   "titulo": "BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê",
+   "resumo": "Estrategistas, incluindo Shusuke Yamada, esperam que o iene se fortaleça, já que sua subvalorização, a melhora nos fluxos de capital e a redução da pressão de hedge sobre ações sustentam uma recuperação The post BofA elege iene como a sua principal aposta no...",
+   "link": "https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-02T07:00:00-03:00"
+  },
+  {
+   "titulo": "Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4",
+   "resumo": "Divergências sobre o ajuste fiscal, saída de Boulos do PSOL e disputa por cargos ampliam as tensões entre aliados de Lula antes do início do novo mandato The post Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4 appeared first on...",
+   "link": "https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-02T07:00:00-03:00"
+  },
+  {
+   "titulo": "Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027",
+   "resumo": "Painel do Onde Investir reúne estrategistas da XP e do Citi para analisar o cenário da Bolsa após o Ibovespa subir 6,21% em novembro e discutir perspectivas para as ações no próximo ano The post Após recuperação do Ibovespa, Citi e XP discutem onde estão as...",
+   "link": "https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-02T07:00:00-03:00"
+  },
+  {
+   "titulo": "Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)",
+   "resumo": "Resumo: O Ibovespa acompanha a divulgação do PIB do terceiro trimestre e dados do fluxo cambial semanal do Banco Central nesta quarta-feira (2). Além disso, lá fora, o mercado acompanha o relatório ADP de empregos privados dos Estados Unidos. Acompanhe os...",
+   "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-02T06:55:21-03:00"
+  },
+  {
+   "titulo": "Vibra (VBBR3) aprova R$ 557 milhões em JCP; veja qual o valor por ação",
+   "resumo": "O conselho de administração da Vibra Energia (VBBR3) aprovou nesta terça-feira (1º) a distribuição de R$ 557,048 milhões em juros sobre capital próprio (JCP) referentes ao exercício social de 2026. O montante corresponde a R$ 0,46553629754 por ação. Terão...",
+   "link": "https://www.moneytimes.com.br/vibra-vbbr3-aprova-r-557-milhoes-em-jcp-veja-qual-o-valor-por-acao-fets/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-02T06:38:00-03:00"
+  },
+  {
+   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)",
+   "resumo": "A agenda econômica desta quarta-feira (2) tem como destaque a divulgação do Produto Interno Bruto (PIB) brasileiro do terceiro trimestre e do relatório ADP de empregos privados nos Estados Unidos. Por aqui, o mercado acompanha a nova leitura do PIB do Brasil,...",
+   "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-4/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-02T06:30:00-03:00"
+  },
+  {
+   "titulo": "CSN Mineração (CMIN3) elege Antônio Daher Padovezi como novo presidente-executivo",
+   "resumo": "A CSN Mineração (CMIN3) anunciou nesta terça-feira (1º) que seu conselho de administração elegeu o engenheiro de minas Antônio Daher Padovezi para a presidência executiva da companhia controlada pela CSN. Padovezi foi eleito para ocupar a vaga deixada pela...",
+   "link": "https://www.moneytimes.com.br/csn-mineracao-cmin3-elege-antonio-daher-padovezi-como-novo-presidente-executivo-fets/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-02T06:27:00-03:00"
+  },
+  {
+   "titulo": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "resumo": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android...",
+   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-02T06:26:17-03:00"
+  },
+  {
+   "titulo": "Bolsas da Ásia fecham sem direção única após recuperação de ações de tecnologia em NY",
+   "resumo": "As bolsas asiáticas fecharam sem direção única nesta quarta-feira (2), em meio à continuidade da recuperação das ações de tecnologia e de empresas ligadas à inteligência artificial (IA) em Wall Street. Na Coreia do Sul, o Kospi subiu 1,22%, para 5.348,86...",
+   "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-apos-recuperacao-de-acoes-de-tecnologia-em-ny-fets/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-02T06:14:00-03:00"
+  },
+  {
+   "titulo": "Google upgrades Android security and scam protection features",
+   "resumo": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-02T05:54:02-03:00"
+  },
+  {
+   "titulo": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "resumo": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely...",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-02T03:22:12-03:00"
+  },
+  {
+   "titulo": "TinyGo 0.45.0",
+   "resumo": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 164 # Comments: 14",
+   "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-02T00:49:59-03:00"
+  },
+  {
+   "titulo": "OpenMono: The open-source mono font",
+   "resumo": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 182 # Comments: 57",
+   "link": "https://openmono.com/",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-01T23:50:06-03:00"
+  },
+  {
+   "titulo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento",
+   "resumo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento Mais da metade da base instalada do PlayStation 5 nos EUA e do XBOX no mundo todo jogou GTA 6 na semana de lançamento . Os dados partem de Mat Piscatella, diretor sênior de Liderança...",
+   "link": "https://canaltech.com.br/games/mais-da-metade-dos-donos-de-ps5-e-xbox-jogou-gta-6-na-semana-de-lancamento/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T20:20:04-03:00"
+  },
+  {
+   "titulo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu",
+   "resumo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu Jogadores têm compartilhado diversos clipes de assaltos e fugas cinematográficas de GTA 6 em menos de duas semanas. O destaque vai para o uso criativo das mecânicas e do posicionamento...",
+   "link": "https://canaltech.com.br/games/jogadores-de-gta-6-criam-fugas-dignas-de-cinema-que-nem-a-rockstar-previu/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T19:19:00-03:00"
+  },
+  {
+   "titulo": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "resumo": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-01T18:59:05-03:00"
+  },
+  {
+   "titulo": "Xepa da Black: Lenovo Idea Tab Pro baixa R$ 1 mil em até 12x na Amazon",
+   "resumo": "Lenovo Idea Tab Pro Gen 2 (128 GB) recebe cupom de R$ 500 OFF exclusivo para membros Amazon Prime. Tablet Premium traz chip Snapdragon, tela de 144 Hz e bateria de 10.200 mAh Xepa da Black: Lenovo Idea Tab Pro baixa R$ 1 mil em até 12x na Amazon",
+   "link": "https://tecnoblog.net/achados/xepa-da-black-lenovo-idea-tab-pro-baixa-r-1-mil-em-ate-12x-na-amazon/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T18:44:50-03:00"
+  },
+  {
+   "titulo": "Smart TV TCL QLED 55” tem o menor preço encontrado na Cyber Week",
+   "resumo": "Smart TV TCL QLED T6C de 55 polegadas é destaque pelo custo-benefício; desconto é 26% no Pix em oferta pós-Black Friday da Amazon Smart TV TCL QLED 55” tem o menor preço encontrado na Cyber Week",
+   "link": "https://tecnoblog.net/achados/smart-tv-tcl-qled-55-tem-o-menor-preco-encontrado-na-cyber-week/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T18:44:13-03:00"
+  },
+  {
+   "titulo": "Massacrado pela crítica, filme de ação com John Cena vira fenômeno na Apple TV",
+   "resumo": "Massacrado pela crítica, filme de ação com John Cena vira fenômeno na Apple TV Na tentativa de encontrar o sucessor de Barbie (2023), a Mattel lançou recentemente Matchbox: O Filme na Apple TV, uma adaptação em live-action do brinquedo automobilístico que foi...",
+   "link": "https://canaltech.com.br/entretenimento/massacrado-pela-critica-filme-de-acao-com-john-cena-vira-fenomeno-na-apple-tv/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T18:32:00-03:00"
+  },
+  {
+   "titulo": "YouTube muda de visual e adota botões de vidro no celular; veja como ficou",
+   "resumo": "YouTube muda de visual e adota botões de vidro no celular; veja como ficou O YouTube tem novos ajustes visuais no aplicativo para celulares. A tela inicial ganhou botões em estilo de vidro e as miniaturas de cada vídeo receberam novos atalhos para curtir,...",
+   "link": "https://canaltech.com.br/apps/youtube-muda-de-visual-e-adota-botoes-de-vidro-no-celular-veja-como-ficou/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T18:16:00-03:00"
+  },
+  {
+   "titulo": "Banco do Brasil e Google barram 77 mil ligações falsas em uma semana",
+   "resumo": "Parceria entre o BB e o Google visa combater o chamado golpe da falsa central telefônica. Banco do Brasil e Google barram 77 mil ligações falsas em uma semana",
+   "link": "https://tecnoblog.net/noticias/banco-do-brasil-e-google-barram-77-mil-ligacoes-falsas-em-uma-semana/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T18:02:08-03:00"
+  },
+  {
+   "titulo": "Cyber Week: Galaxy Watch 9 despenca em promoção com super desconto de 61%",
+   "resumo": "Galaxy Watch 9 com maior autonomia de bateria e processador Snapdragon Wear Elite está muito barato com cupom e Pix no Mercado Livre Cyber Week: Galaxy Watch 9 despenca em promoção com super desconto de 61%",
+   "link": "https://tecnoblog.net/achados/cyber-week-galaxy-watch-9-despenca-em-promocao-com-super-desconto-de-61/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T17:37:52-03:00"
+  },
+  {
+   "titulo": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "resumo": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-01T17:35:25-03:00"
+  },
+  {
+   "titulo": "UK probes suspected AI-powered cyberattack on pensions department",
+   "resumo": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-01T16:59:41-03:00"
+  },
+  {
+   "titulo": "Novo app da Caixa revela dinheiro esquecido por clientes",
+   "resumo": "\"Novo App Caixa\" reúne contas e benefícios em um único ambiente. Unificação faz usuários encontrem saldos desconhecidos em contas antigas. Novo app da Caixa revela dinheiro esquecido por clientes",
+   "link": "https://tecnoblog.net/noticias/novo-app-da-caixa-revela-dinheiro-esquecido-por-clientes/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T16:00:38-03:00"
+  },
+  {
+   "titulo": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
+   "resumo": "Pesquisa encontrou método teoricamente mais eficiente contra criptografias ML-KEM e ML-DSA, mas ainda não seria aplicável na vida real. Anthropic encontra possível fraqueza em criptografia pós-quântica",
+   "link": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T15:49:50-03:00"
+  },
+  {
+   "titulo": "iPhone 17 (512 GB) tem uma das melhores ofertas do ano na Cyber Week",
+   "resumo": "iPhone 17 com tela OLED e câmeras que filmam em 4K fica R$ 3.700 mais barato com cupom e opção de parcelamento em 12x sem juros iPhone 17 (512 GB) tem uma das melhores ofertas do ano na Cyber Week",
+   "link": "https://tecnoblog.net/achados/iphone-17-512-gb-tem-uma-das-melhores-ofertas-do-ano-na-cyber-week/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T15:26:29-03:00"
+  },
+  {
+   "titulo": "Canada says AI-driven attack breached its export permit system",
+   "resumo": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-01T15:07:57-03:00"
+  },
+  {
+   "titulo": "Galaxy S25 pode ter vendas suspensas nos EUA",
+   "resumo": "Comissão comercial dos Estados Unidos emitiu ordens contra aparelhos da Samsung. Disputa envolve patente de câmera da Maxell. Galaxy S25 pode ter vendas suspensas nos EUA",
+   "link": "https://tecnoblog.net/noticias/galaxy-s25-pode-ter-vendas-suspensas-nos-eua/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-01T14:29:48-03:00"
+  },
+  {
+   "titulo": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "resumo": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older...",
+   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T13:50:26-03:00"
+  },
+  {
+   "titulo": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "resumo": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631,...",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T13:31:45-03:00"
+  },
+  {
+   "titulo": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "resumo": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to...",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T12:40:23-03:00"
+  },
+  {
+   "titulo": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "resumo": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply...",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T09:36:27-03:00"
+  },
+  {
+   "titulo": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "resumo": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection...",
+   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T08:33:30-03:00"
+  },
+  {
+   "titulo": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "resumo": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security...",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-01T07:23:27-03:00"
+  },
+  {
+   "titulo": "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
+   "resumo": "Project Loom and virtual threads ( JEP 444 ) changed the calculus on blocking. Java applications no longer need to be async and non-blocking to scale. Simply block, and the JDK handles platform thread sharing transparently. Application code doesn't have to...",
+   "link": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+   "fonte": "Spring Blog",
+   "categoria": "dev",
+   "data": "2026-11-30T21:00:00-03:00"
   },
   {
    "titulo": "This Week in Spring - December 1st, 2026",
@@ -130,332 +442,20 @@
    "data": "2026-11-30T21:00:00-03:00"
   },
   {
-   "titulo": "FII VGHF11 dispara 4% na Bolsa e confirma dividendos de dezembro; veja valor",
-   "resumo": "Os rendimentos distribuídos por fundos imobiliários são isentos de Imposto de Renda para pessoas físicas. The post FII VGHF11 dispara 4% na Bolsa e confirma dividendos de dezembro; veja valor appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/onde-investir/fii-vghf11-dispara-4-na-bolsa-e-confirma-dividendos-de-dezembro-veja-valor/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-11-30T20:59:40-03:00"
-  },
-  {
-   "titulo": "FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data",
-   "resumo": "O Maxi Renda (MXRF11) tem adotado uma estratégia seletiva de alocação em meio ao cenário de juros elevados e menor liquidez no mercado de crédito. The post FII MXRF11 confirma novo pagamento de dividendo para dezembro; confira valor e data appeared first on...",
-   "link": "https://www.infomoney.com.br/onde-investir/fii-mxrf11-confirma-novo-pagamento-de-dividendo-para-dezembro-confira-valor-e-data/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-11-30T20:49:53-03:00"
-  },
-  {
-   "titulo": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "resumo": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T20:16:29-03:00"
-  },
-  {
-   "titulo": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-   "resumo": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 277 # Comments: 177",
-   "link": "https://cirg.org/statements/1/?dedupe",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-11-30T19:55:32-03:00"
-  },
-  {
-   "titulo": "Lula confirma: Alckmin estará no Ministério da Segurança Pública no novo governo",
-   "resumo": "O vice-presidente Geraldo Alckmin (PSB) foi escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para ser o futuro ministro da Segurança Pública no quarto mandato do petista, segundo a Secretaria de Comunicação Social (Secom) da Presidência em nota nesta...",
-   "link": "https://www.moneytimes.com.br/lula-confirma-alckmin-estara-no-ministerio-da-seguranca-publica-no-novo-governo-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:37:27-03:00"
-  },
-  {
-   "titulo": "Oncoclínicas (ONCO3) avança em recuperação extrajudicial após Justiça rejeitar pedidos de encerramento",
-   "resumo": "A Oncoclínicas (ONCO3) obteve uma decisão favorável no processo de recuperação extrajudicial em tramitação na 3ª Vara de Falências e Recuperações Judiciais de São Paulo. Segundo a companhia, o juiz responsável pelo caso rejeitou os pedidos de extinção do...",
-   "link": "https://www.moneytimes.com.br/oncoclinicas-onco3-avanca-em-recuperacao-extrajudicial-apos-justica-rejeitar-pedidos-de-encerramento/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:36:33-03:00"
-  },
-  {
-   "titulo": "Equatorial (EQTL3) aprova JCP de R$ 289 milhões; confira quem tem direito",
-   "resumo": "A Equatorial (EQTL3) aprovou a distribuição de R$ 288,9 milhões em juros sobre capital próprio (JCP), equivalente a R$ 0,23 por ação, desconsideradas as ações em tesouraria. Terão direito ao provento os investidores com posição acionária ao fim do pregão de 3...",
-   "link": "https://www.moneytimes.com.br/equatorial-eqtl3-aprova-jcp-de-r-289-milhoes-confira-quem-tem-direito/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:25:52-03:00"
-  },
-  {
-   "titulo": "Fleury (FLRY3) aprova R$ 174,23 milhões em JCP; confira prazos",
-   "resumo": "O Grupo Fleury (FLRY3) aprovou o pagamento de R$ 174,23 milhões em juros sobre capital próprio (JCP). O valor é de R$ 0,32050693833 por ação, sem contar os papéis mantidos em tesouraria. O aviso aos acionistas foi enviado à Comissão de Valores Mobiliários...",
-   "link": "https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:16:27-03:00"
-  },
-  {
-   "titulo": "Isa Energia (ISAE4): Axia (AXIA3) volta a despachar ações e fatia cai para 6%",
-   "resumo": "A Axia (AXIA3) voltou a reduzir sua participação na Isa Energia Brasil (ISAE3; ISAE4), segundo comunicado divulgado pela companhia ao mercado nesta segunda (30). A investidora informou que passou a deter 5,34 milhões de ações ordinárias e 37,41 milhões de...",
-   "link": "https://www.moneytimes.com.br/isa-energia-isae4-axia-axia3-volta-a-despachar-acoes-e-fatia-cai-para-6/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:15:14-03:00"
-  },
-  {
-   "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
-   "resumo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China A Anthropic adiou em pelo menos seis semanas o pré-treinamento de seu próximo modelo de inteligência artificial (IA). A desenvolvedora do Claude pretende utilizar o período para...",
-   "link": "https://canaltech.com.br/inteligencia-artificial/anthropic-adia-treino-de-proxima-ia-por-temor-de-roubo-de-tecnologia-pela-china/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T19:02:00-03:00"
-  },
-  {
-   "titulo": "Gerdau (GGBR4) corta capex de 2026 para R$ 4,4 bilhões; 2027 terá R$ 4,2 bilhões em investimentos",
-   "resumo": "A Gerdau (GGBR4) revisou seu plano de investimentos (capex) para o exercício social de 2026, de R$ 4,7 bilhões para R$ 4,4 bilhões. Do total, R$ 2,4 bilhões vão para manutenção. Esses recursos estão ligados ao prolongamento da vida útil e a melhorias...",
-   "link": "https://www.moneytimes.com.br/gerdau-ggbr4-corta-capex-de-2026-para-r-44-bilhoes-2027-tera-r-42-bilhoes-em-investimentos-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-11-30T19:01:37-03:00"
-  },
-  {
-   "titulo": "Por quê Marvel ficará um ano sem filmes entre Vingadores: Doutor Destino e Guerras Secretas?",
-   "resumo": "Por quê Marvel ficará um ano sem filmes entre Vingadores: Doutor Destino e Guerras Secretas? A Marvel Studios decidiu que, entre Vingadores: Doutor Destino e Guerras Secretas , nenhum filme de sua saga será lançado nos cinemas. A escolha deixou o público...",
-   "link": "https://canaltech.com.br/entretenimento/por-que-marvel-ficara-um-ano-sem-filmes-entre-vingadores-doutor-destino-e-guerras-secretas/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:57:00-03:00"
-  },
-  {
-   "titulo": "Lançamento: AirPods 5 surgem com 35% OFF na Cyber Monday 2026",
-   "resumo": "Novos fones de ouvido da Apple prometem ANC melhorado e integração com a Siri AI. Assinantes Amazon Prime recebem desconto exclusivo e válido apenas por mais algumas horas Lançamento: AirPods 5 surgem com 35% OFF na Cyber Monday 2026",
-   "link": "https://tecnoblog.net/achados/lancamento-airpods-5-surgem-com-35-off-na-cyber-monday-2026/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:51:04-03:00"
-  },
-  {
-   "titulo": "Anthropic adia treinamento de próximo modelo de IA por segurança",
-   "resumo": "Empresa postergou em pelo menos seis semanas o pré-treinamento de seu próximo modelo. Anthropic adia treinamento de próximo modelo de IA por segurança",
-   "link": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:38:51-03:00"
-  },
-  {
-   "titulo": "TV 4K LG QNED 65″ cai 36% em até 12x com cupom na Cyber Moday",
-   "resumo": "Smart TV 4K LG QNED70 de 2026 com painel com Mini LED e assistente de IA recebe oferta em até 12x sem juros com cupom no AliExpress TV 4K LG QNED 65″ cai 36% em até 12x com cupom na Cyber Moday",
-   "link": "https://tecnoblog.net/achados/tv-4k-lg-qned-65-cai-36-em-ate-12x-com-cupom-na-cyber-moday/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:31:52-03:00"
-  },
-  {
-   "titulo": "Turnitin confirms student data exposed in education platform breach",
-   "resumo": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T18:26:26-03:00"
-  },
-  {
-   "titulo": "Série B soma 63 milhões de visualizações no YouTube em 2026",
-   "resumo": "Série B soma 63 milhões de visualizações no YouTube em 2026 A Série B do Campeonato Brasileiro registrou 63 milhões de visualizações em transmissões ao vivo no YouTube durante a temporada de 2026. Os números colocaram o torneio entre os principais motores de...",
-   "link": "https://canaltech.com.br/internet-e-redes-sociais/serie-b-soma-63-milhoes-de-visualizacoes-no-youtube-em-2026/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:04:12-03:00"
-  },
-  {
-   "titulo": "NVIDIA é acusada de distribuir livros piratas via torrent e repassá-los à Adobe",
-   "resumo": "NVIDIA é acusada de distribuir livros piratas via torrent e repassá-los à Adobe A Adobe foi identificada como uma das empresas que supostamente receberam livros piratas da NVIDIA para o desenvolvimento de tecnologias de inteligência artificial (IA). A...",
-   "link": "https://canaltech.com.br/mercado/nvidia-e-acusada-de-distribuir-livros-piratas-via-torrent-e-repassa-los-a-adobe/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:03:00-03:00"
-  },
-  {
-   "titulo": "Thriller de espionagem duradouro da Apple TV confirma retorno em 2027",
-   "resumo": "Thriller de espionagem duradouro da Apple TV confirma retorno em 2027 Falar em Apple TV para muita gente é falar em sucessos como Ted Lasso e Ruptura , mas existe uma produção excelente do streaming da Maçã que passa despercebida pelo grande público que pode...",
-   "link": "https://canaltech.com.br/entretenimento/thriller-de-espionagem-duradouro-da-apple-tv-confirma-retorno-em-2027/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T18:01:00-03:00"
-  },
-  {
-   "titulo": "Como consultar o IMEI para saber se o celular foi roubado ou está bloqueado",
-   "resumo": "Consultar o IMEI no Celular Legal da Anatel é um meio gratuito e seguro de verificar a autenticidade do aparelho, prevenindo golpes na compra de aparelhos usados Como consultar o IMEI para saber se o celular foi roubado ou está bloqueado",
-   "link": "https://tecnoblog.net/responde/como-consultar-imei-celular-anatel-blacklists/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T17:57:35-03:00"
-  },
-  {
-   "titulo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV",
-   "resumo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV A Apple anunciou, nesta segunda-feira (30), o lançamento de cinco produtos com acabamento ou detalhes na cor vermelha para apoiar o combate ao HIV. A novidade marca os 20 anos de parceria da empresa...",
-   "link": "https://canaltech.com.br/smartphone/apple-lanca-5-produtos-vermelhos-para-apoiar-combate-ao-hiv/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T17:56:09-03:00"
-  },
-  {
-   "titulo": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "resumo": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T17:18:59-03:00"
-  },
-  {
-   "titulo": "Cyber Monday: Galaxy Watch 9 LTE cai para quase metade do preço no Magalu",
-   "resumo": "Galaxy Watch 9 de 40 mm com corpo de Alumínio e bateria de até 40 horas recebe desconto com cupom exclusivo no app Magalu Cyber Monday: Galaxy Watch 9 LTE cai para quase metade do preço no Magalu",
-   "link": "https://tecnoblog.net/achados/cyber-monday-galaxy-watch-9-lte-cai-para-quase-metade-do-preco-no-magalu/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T17:09:51-03:00"
-  },
-  {
-   "titulo": "Mantenedor do Linux remove código para “calar” IA que aponta bugs",
-   "resumo": "Ferramentas de IA estavam reportando falhas em um driver do Linux praticamente sem uso. A solução? Remover as suas 9 mil linhas de código. Mantenedor do Linux remove código para “calar” IA que aponta bugs",
-   "link": "https://tecnoblog.net/noticias/desenvolvedor-do-linux-remove-codigo-para-calar-ias-que-apontam-bugs/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T16:41:29-03:00"
-  },
-  {
-   "titulo": "Cyber Monday: Motorola Razr Fold (1 TB) segue com preço recorde",
-   "resumo": "Razr Fold de 1 TB com tela AMOLED e bateria de 6.000 mAh atinge o menor preço histórico com pagamento via Pix no Magazine Luiza Cyber Monday: Motorola Razr Fold (1 TB) segue com preço recorde",
-   "link": "https://tecnoblog.net/achados/cyber-monday-motorola-razr-fold-1-tb-segue-com-preco-recorde/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T16:23:50-03:00"
-  },
-  {
-   "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-   "resumo": "Mudança foi registrada no OpenRouter, plataforma que reúne modelos de IA. Lançamento do Gemini 4 Neon pode ter impulsionado IAs do Google. Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-   "link": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-11-30T15:54:40-03:00"
-  },
-  {
-   "titulo": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "resumo": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by...",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T14:53:41-03:00"
-  },
-  {
    "titulo": "More agents, fewer blind spots: Inside GitHub Copilot code review",
    "resumo": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-   "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
    "fonte": "GitHub Blog",
    "categoria": "dev",
    "data": "2026-11-30T14:30:00-03:00"
   },
   {
-   "titulo": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "resumo": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8...",
-   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T13:38:52-03:00"
-  },
-  {
-   "titulo": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "resumo": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T13:20:14-03:00"
-  },
-  {
-   "titulo": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "resumo": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS...",
-   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T13:02:56-03:00"
-  },
-  {
    "titulo": "Private vulnerability reporting is reshaping open source security on GitHub",
    "resumo": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability...",
-   "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
    "fonte": "GitHub Blog",
    "categoria": "dev",
    "data": "2026-11-30T13:00:00-03:00"
-  },
-  {
-   "titulo": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "resumo": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some...",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T12:16:38-03:00"
-  },
-  {
-   "titulo": "AI agents can cut security corners—and you wouldn’t even notice",
-   "resumo": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents...",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T12:01:11-03:00"
-  },
-  {
-   "titulo": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "resumo": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-11-30T10:08:08-03:00"
-  },
-  {
-   "titulo": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "resumo": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late...",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T09:23:02-03:00"
-  },
-  {
-   "titulo": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "resumo": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat...",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T09:04:14-03:00"
-  },
-  {
-   "titulo": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "resumo": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's...",
-   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T07:43:14-03:00"
-  },
-  {
-   "titulo": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "resumo": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings,...",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-11-30T05:51:11-03:00"
-  },
-  {
-   "titulo": "From ChatMemory to the Session API in Spring AI 2.1",
-   "resumo": "Spring AI: Session API | Migrating to Session Memory | Demo With Spring AI 2.1, the ChatMemory API, its repositories and the MessageChatMemoryAdvisor are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then....",
-   "link": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
-   "fonte": "Spring Blog",
-   "categoria": "dev",
-   "data": "2026-11-29T21:00:00-03:00"
-  },
-  {
-   "titulo": "Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb",
-   "resumo": "Spring Boot 4.2 is here—and we’re throwing a release party to celebrate! Join Dan Vega and DaShaun Carter for a special edition of Spring Office Hours as they welcome Phil Webb, co-creator of Spring Boot, to celebrate the release of Spring Boot 4.2.0. We’ll...",
-   "link": "https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31",
-   "fonte": "Spring Blog",
-   "categoria": "dev",
-   "data": "2026-11-29T21:00:00-03:00"
   }
  ],
  "fontes_com_erro": []
