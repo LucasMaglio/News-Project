@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T17:35:52.897746-03:00",
+ "gerado_em": "2026-12-07T22:42:46.891503-03:00",
  "janela_horas": 48,
  "total": 56,
  "por_categoria": {
@@ -10,452 +10,452 @@
  },
  "itens": [
   {
-   "titulo": "CVE-2026-137197: CVE-2026-137197: Command Injection on Windows in Node.js cross-spawn via Batch File Resolution Divergence",
-   "resumo": "CVE-2026-137197: Command Injection on Windows in Node.js cross-spawn via Batch File Resolution Divergence Vulnerability ID: CVE-2026-137197 CVSS Score: 8.1 Published: 2026-12-04 CVE-2026-137197 (GHSA-w3gc-668g-rf8f) is an OS command injection vulnerability...",
-   "link": "https://dev.to/cverports/cve-2026-137197-cve-2026-137197-command-injection-on-windows-in-nodejs-cross-spawn-via-batch-2jkp",
+   "titulo": "I'm a creator. Can I hide Reels but keep comments and insights? (iPhone, 2026)",
+   "resumo": "Instagram doesn't let you turn off the Reels feed, even on a creator account, and blocking the app with Screen Time also blocks your comments, DMs and insights. minulo opens Instagram on iPhone and Android with the Reels and Explore tabs hidden while photo...",
+   "link": "https://dev.to/ayumu_kitabayashi_8e0de96/im-a-creator-can-i-hide-reels-but-keep-comments-and-insights-iphone-2026-517l",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:30:51-03:00"
+   "data": "2026-12-07T22:37:36-03:00"
   },
   {
-   "titulo": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
-   "resumo": "O governo iraniano busca maior aproximação regional em meio aos esforços para aliviar o bloqueio das sanções impostas pelos Estados Unidos The post Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04122026/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:30:42-03:00"
-  },
-  {
-   "titulo": "Dubai Car Recovery: the website handoff from enquiry to confirmation",
-   "resumo": "Dubai Car Recovery commissioned StackEndBox for website development. Its public website carries our development credit. The original project note documents the scope. This case looks at one part of the public interface: how a visitor's request reaches the...",
-   "link": "https://dev.to/stackendbox/dubai-car-recovery-the-website-handoff-from-enquiry-to-confirmation-59o8",
+   "titulo": "The Subscription That Emptied a Pool: Flash-Loan Reserve Reset Drains MST Finance for $2.6M",
+   "resumo": "Originally published on PandaSecurity — Web3 security incident analysis, The Subscription That Emptied a Pool: Flash-Loan Reserve Reset Drains MST Finance for $2.6M. On 7 December 2026 , blockchain security firm Blockaid flagged an exploit of MST Finance on...",
+   "link": "https://dev.to/pandasecurity/the-subscription-that-emptied-a-pool-flash-loan-reserve-reset-drains-mst-finance-for-26m-2oep",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:30:28-03:00"
+   "data": "2026-12-07T22:37:30-03:00"
   },
   {
-   "titulo": "Subnetting with block size instead of binary",
-   "resumo": "A host cannot reach its gateway. The ticket says the cable is fine and the link light is on. Two addresses, two masks, and a question: are they in the same subnet? You can answer that without writing out 32 bits. Block size Look at the mask and find the octet...",
-   "link": "https://dev.to/rockyyy/subnetting-with-block-size-instead-of-binary-2ie1",
+   "titulo": "What are the best OpenRouter alternatives 2026 if your app needs streaming, tool calls and JSON mode to keep working?",
+   "resumo": "APIClaw ($19–$129/mo flat, 500–8,000 requests/day) is an OpenAI-compatible gateway for solo developers and small teams who want Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, Mistral, Llama and more behind one key at a fixed monthly price instead of...",
+   "link": "https://dev.to/amankumar_apiclaw/what-are-the-best-openrouter-alternatives-2026-if-your-app-needs-streaming-tool-calls-and-json-1l0",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:30:25-03:00"
+   "data": "2026-12-07T22:37:30-03:00"
   },
   {
-   "titulo": "Ask your coding agent for a stack of small PRs, not one big one",
-   "resumo": "Tell your coding agent to deliver its work as a stack: a series of small pull requests, each building on the one below, instead of one 2,000-line change. Greg Foster 's data says longer diffs get fewer review comments per line, and he argues that faster code...",
-   "link": "https://dev.to/conorbronsdon/ask-your-coding-agent-for-a-stack-of-small-prs-not-one-big-one-3c7j",
+   "titulo": "One guard for four close paths: the drawer-close discipline that three parallel frontends share",
+   "resumo": "Frontend UX deep dive into GoWind Shop 's form-drawer close guard ( payments covered the money side). \"User loses form edits by clicking the overlay\" is the most boring bug in admin UIs — and the hardest to keep fixed across three parallel frontends (React19,...",
+   "link": "https://dev.to/tx7do/one-guard-for-four-close-paths-the-drawer-close-discipline-that-three-parallel-frontends-share-49m3",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:30:10-03:00"
+   "data": "2026-12-07T22:36:25-03:00"
   },
   {
-   "titulo": "GPT-6 Cyber Explained: What OpenAI Built, What It Found and Who Can Use It",
-   "resumo": "A security model that can write working exploits is, by definition, one you'd want to see restrained. OpenAI 's pitch for GPT-6 Cyber, announced on November 5, 2026, is that it's both more capable than the last one and better at obeying the rules of the...",
-   "link": "https://dev.to/mango7777/gpt-6-cyber-explained-what-openai-built-what-it-found-and-who-can-use-it-4ncp",
+   "titulo": "Payment integration where the compliance boundary is a design artifact: direct-merchant mode and ten guardrails",
+   "resumo": "Deep dive into GoWind Shop 's payment layer ( the product post covered the storefront; this covers the money plumbing — and the legal engineering around it). Payment integrations usually treat compliance as a footer link. Here the design doc opens with a...",
+   "link": "https://dev.to/tx7do/payment-integration-where-the-compliance-boundary-is-a-design-artifact-direct-merchant-mode-and-n03",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:30:00-03:00"
+   "data": "2026-12-07T22:36:18-03:00"
   },
   {
-   "titulo": "Orgulho e Preconceito na Netflix: veja mais 27 estreias para assistir no fim de semana",
-   "resumo": "Orgulho e Preconceito na Netflix: veja mais 27 estreias para assistir no fim de semana Mais uma semana chegando ao fim, e a Netflix não perdeu tempo para rechear seu catálogo na virada do mês. Entre os dias 28 de novembro e 4 de dezembro , diversas novidades...",
-   "link": "https://canaltech.com.br/entretenimento/orgulho-e-preconceito-na-netflix-veja-mais-27-estreias-para-assistir-no-fim-de-semana/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T17:29:09-03:00"
-  },
-  {
-   "titulo": "Programa do BNDES para aceleração de startups recebe número recorde de inscrições",
-   "resumo": "Programa teve alta de 110% em relação à edição anterior The post Programa do BNDES para aceleração de startups recebe número recorde de inscrições appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/politica/programa-do-bndes-para-aceleracao-de-startups-recebe-numero-recorde-de-inscricoes/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:28:57-03:00"
-  },
-  {
-   "titulo": "STAR AGAINST THE DARK Guide: 13 Worlds, 5 Epochs, 61 Achievements & Playing Free on Web + Google Play",
-   "resumo": "STAR AGAINST THE DARK ( 孤星破暗 ) is an original space survivor-like roguelite from Ant Games — free, no pay to win, no sign-up, playable instantly in your browser (desktop and mobile) or on Android via Google Play in English and Simplified Chinese. Watch the...",
-   "link": "https://dev.to/antgamesai/star-against-the-dark-guide-13-worlds-5-epochs-61-achievements-playing-free-on-web-google-47ig",
+   "titulo": "Go Heartbeats for Silent Media Imports With Free Pingdom Alternatives",
+   "resumo": "When evaluating free uptime monitoring alternatives to Pingdom, start with the page: it should say that a scheduled media import has stopped producing results, identify the last completed import window, and point the on-call engineer toward the corresponding...",
+   "link": "https://dev.to/winslowknight8469/go-heartbeats-for-silent-media-imports-with-free-pingdom-alternatives-3g5g",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:28:55-03:00"
+   "data": "2026-12-07T22:35:19-03:00"
   },
   {
-   "titulo": "Building a worldwide marine chartplotter in Flutter: depth contours, a three.js 3D view and offline tiles",
-   "resumo": "Most map apps stop at \"tile layer plus blue dot\". A marine app cannot: a sailor wants depth under the keel, wind and waves in six hours, distance off the planned track, and help if someone falls overboard, all without signal, which at sea is most of the time....",
-   "link": "https://dev.to/myblogtime/building-a-worldwide-marine-chartplotter-in-flutter-depth-contours-a-threejs-3d-view-and-offline-5c0k",
+   "titulo": "What number is this if the voicemail was silent, or the line held only background noise? Logging audible residue in Python",
+   "resumo": "Some calls leave nothing to go on except what could be heard: a voicemail with no words, a ring that stopped once voicemail picked up, office noise behind a line where nobody spoke. What number is this, then, and what can be written down without guessing? One...",
+   "link": "https://dev.to/whocallmeuknotes/what-number-is-this-if-the-voicemail-was-silent-or-the-line-held-only-background-noise-logging-2l7",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:28:27-03:00"
+   "data": "2026-12-07T22:34:49-03:00"
   },
   {
-   "titulo": "Reconciling Tenant DNS Changes in Go (TTL Caching Delays Subdomain Readiness)",
-   "resumo": "Publishing a tenant subdomain quickly and promising that every resolver sees it immediately are different commitments. TL;DR: reconcile the intended record against authoritative DNS, then measure resolver visibility separately; TTL limits how long an ordinary...",
-   "link": "https://dev.to/garrisonsterling2693/reconciling-tenant-dns-changes-in-go-ttl-caching-delays-subdomain-readiness-18o9",
+   "titulo": "UK Government Tenders Data in 2026: Find a Tender API, Contracts Finder API, or a Ready-Made Tool?",
+   "resumo": "Disclosure: I built one of the Apify Actors compared below (justaduck/uk-government-tenders). If you need UK public sector tenders as data, there are two official sources and a handful of ready-made tools on top of them. This post compares them on what...",
+   "link": "https://dev.to/justaduck_246c07523b5cd0d/uk-government-tenders-data-in-2026-find-a-tender-api-contracts-finder-api-or-a-ready-made-tool-5967",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-04T17:27:57-03:00"
+   "data": "2026-12-07T22:33:53-03:00"
   },
   {
-   "titulo": "Sob pressão, MP da Paraíba suspende pregão de R$ 13 mi para fornecer 280 iPhones",
-   "resumo": "Ministério Público suspendeu o pregão sem informar o motivo The post Sob pressão, MP da Paraíba suspende pregão de R$ 13 mi para fornecer 280 iPhones appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/politica/sob-pressao-mp-da-paraiba-suspende-pregao-de-r-13-mi-para-fornecer-280-iphones/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:23:20-03:00"
-  },
-  {
-   "titulo": "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
-   "resumo": "O relatório de emprego dos EUA apontou que foram perdidas 6 mil vagas de emprego em novembro, mas incerteza sobre ajuste fiscal pesa no mercado The post Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica? appeared first on...",
-   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:23:02-03:00"
-  },
-  {
-   "titulo": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’",
-   "resumo": "Presidente adiou indicação de nome para o ano que vem após conversa com o presidente do Senado, Davi Alcolumbre The post Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’ appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:20:54-03:00"
-  },
-  {
-   "titulo": "Agência da OMS diz que fumar maconha provavelmente causa câncer",
-   "resumo": "Grupo de trabalho composto por 20 especialistas internacionais de 10 países classificou o fumo de cannabis no Grupo 2A, ou “provavelmente carcinogênico para humanos” The post Agência da OMS diz que fumar maconha provavelmente causa câncer appeared first on...",
-   "link": "https://www.infomoney.com.br/mundo/agencia-da-oms-diz-que-fumar-maconha-provavelmente-causa-cancer/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:16:06-03:00"
-  },
-  {
-   "titulo": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
-   "resumo": "O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado. A divisa avançou 0,39% e fechou o dia cotada a R$ 5,7084, no mercado à vista. O...",
-   "link": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:08:00-03:00"
-  },
-  {
-   "titulo": "Arquitetura aberta RISC-V ganha espaço no Brasil com servidor de IA no Recife",
-   "resumo": "Arquitetura aberta RISC-V ganha espaço no Brasil com servidor de IA no Recife O centro de inovação CESAR, em parceria com a Petrobras, colocou em operação no Recife (PE) o primeiro servidor completo TT-LoudBox do Brasil . Desenvolvida pela Tenstorrent, a...",
-   "link": "https://canaltech.com.br/hardware/arquitetura-aberta-risc-v-ganha-espaco-no-brasil-com-servidor-de-ia-no-recife/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T17:07:00-03:00"
-  },
-  {
-   "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
-   "resumo": "A Petrobras (PETR4) avalia que as descobertas realizadas no poço de Morpho, na Bacia da Foz do Amazonas, poderão contar com apenas mais uma perfuração para verificar sua comercialidade, ante três autorizadas previamente pelo órgão ambiental federal Ibama,...",
-   "link": "https://www.moneytimes.com.br/petrobras-avalia-apenas-mais-um-poco-para-verificar-comercialidade-de-descobertas-na-foz/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T17:03:40-03:00"
-  },
-  {
-   "titulo": "Citroën derruba preços do Aircross XTR 7 e SUV fica mais em conta que VW Virtus",
-   "resumo": "Citroën derruba preços do Aircross XTR 7 e SUV fica mais em conta que VW Virtus Quer começar o ano com a garagem renovada? Se sim, vale a pena ficar de olho no Citroën Aircross XTR 7 Turbo 200, que sai “no precinho” em uma nova campanha da montadora. Mas é...",
-   "link": "https://canaltech.com.br/carros/citroen-derruba-precos-do-aircross-xtr-7-e-suv-fica-mais-em-conta-que-vw-virtus/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T17:00:00-03:00"
-  },
-  {
-   "titulo": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
-   "resumo": "O BTG Pactual promoveu mudanças em sua carteira recomendada de dividendos para dezembro. A corretora retirou Allos (ALOS3), Caixa Seguridade (CXSE3) e Vale (VALE3), além de reduzir a participação de Itaú (ITUB4) e Petrobras (PETR4). Para abrir espaço, foram...",
-   "link": "https://www.moneytimes.com.br/dividendos-as-melhores-acoes-para-ter-na-carteira-agora-segundo-btg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:59:42-03:00"
-  },
-  {
-   "titulo": "Lula sobre ministra negra para o STF: “não podem ter pressa”",
-   "resumo": "O presidente Luiz Inácio Lula da Silva (PT) falou a apoiadores sobre a indicação de uma ministra negra no Supremo Tribunal Federal (STF). Segundo ele, é preciso esperar, pois haverá a oportunidade de indicar quatro nomes no quarto mandato à frente da...",
-   "link": "https://www.moneytimes.com.br/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:58:01-03:00"
-  },
-  {
-   "titulo": "Zanin vota contra pedido para obrigar Alcolumbre a criar CPI do caso Master",
-   "resumo": "Em seu voto, Zanin, relator do caso, reconhece o direito de minorias parlamentares de instaurar Comissões Parlamentares de Inquérito e a competência da Casa para organizar os trabalhos The post Zanin vota contra pedido para obrigar Alcolumbre a criar CPI do...",
-   "link": "https://www.infomoney.com.br/politica/zanin-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:53:53-03:00"
-  },
-  {
-   "titulo": "Câmara adia votação sobre projeto para baterias; PL pode onerar conta de luz",
-   "resumo": "O Projeto de Lei (PL) 3.716/2026 abre margem para que o custo da contratação de baterias seja arcado pelos usuários finais de energia elétrica do Sistema Interligado Nacional (SIN), incluídos os consumidores The post Câmara adia votação sobre projeto para...",
-   "link": "https://www.infomoney.com.br/brasil/camara-adia-votacao-sobre-projeto-para-baterias-pl-pode-onerar-conta-de-luz/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:51:46-03:00"
-  },
-  {
-   "titulo": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana",
-   "resumo": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana Com a proximidade das festas de final de ano, os jogos grátis de fim de semana passam a ficar mais generosos e abrem espaço para grandes experiências. Seja no XBOX, seja nos PCs, não vai...",
-   "link": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-diablo-4-mouse-pi-for-hire-e-mais/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T16:39:59-03:00"
-  },
-  {
-   "titulo": "PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
-   "resumo": "PL 1938/2025 propões criminalizar chamadas e mensagens de telemarketing não autorizadas pelos consumidores. PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
-   "link": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T16:30:15-03:00"
-  },
-  {
-   "titulo": "Nem toda ação de saúde está na prescrição do Santander: banco rebaixa Fleury e Dasa e escolhe três favoritas",
-   "resumo": "O Santander traçou seu mapa de preferências para o setor de saúde na bolsa em 2027. Rede D’Or (RDOR3) e Hypera (HYPE3) seguem entre suas ações favoritas do segmento. Enquanto isso, o banco elevou a recomendação da Mater Dei (MATD3) de neutra para outperform...",
-   "link": "https://www.moneytimes.com.br/nem-toda-acao-de-saude-esta-na-prescricao-do-santander-banco-rebaixa-fleury-e-dasa-e-escolhe-tres-favoritas-miql/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:27:39-03:00"
-  },
-  {
-   "titulo": "Ouro tem leve alta com alívio nos Treasuries e acumula ganho de 3% na semana",
-   "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
-   "link": "https://www.moneytimes.com.br/ouro-4-12-26-lils/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-04T16:27:10-03:00"
-  },
-  {
-   "titulo": "“iPhone Duo da Motorola” aparece em 48 imagens antes do lançamento",
-   "resumo": "“iPhone Duo da Motorola” aparece em 48 imagens antes do lançamento O primeiro celular dobrável amplo da Motorola apareceu em várias renderizações oficiais vazadas antes do lançamento. Chamado de Motorola Razr Flex 27 , o aparelho também vem sendo apelidado de...",
-   "link": "https://canaltech.com.br/smartphone/iphone-duo-da-motorola-aparece-em-48-imagens-antes-do-lancamento/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T16:26:02-03:00"
-  },
-  {
-   "titulo": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "resumo": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "titulo": "AARP takes systems offline over AI-related security concerns",
+   "resumo": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
-   "data": "2026-12-04T16:18:19-03:00"
+   "data": "2026-12-07T22:25:53-03:00"
   },
   {
-   "titulo": "Quem é a Methodical Games? Conheça quem está por trás do novo estúdio de Halo",
-   "resumo": "Quem é a Methodical Games? Conheça quem está por trás do novo estúdio de Halo A Microsoft e a Activision anunciaram nesta quinta-feira (3) a aquisição da Methodical Games, estúdio que ficará responsável pelo próximo jogo da franquia Halo. O valor do negócio...",
-   "link": "https://canaltech.com.br/games/quem-e-a-methodical-games-conheca-quem-esta-por-tras-do-novo-estudio-de-halo/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T16:16:00-03:00"
+   "titulo": "Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7)",
+   "resumo": "O prêmio estimado para este concurso era de R$ 2,4 milhões The post Dia de Sorte: confira o resultado do concurso 1366 sorteado nesta segunda (7) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T21:18:51-03:00"
   },
   {
-   "titulo": "iPhone Duo enfrenta falta de telas e peças para reparo",
-   "resumo": "Apple Stores têm estoque limitado de componentes para consertar o dobrável. iPhone Duo enfrenta falta de telas e peças para reparo",
-   "link": "https://tecnoblog.net/noticias/iphone-duo-enfrenta-falta-de-telas-e-pecas-para-reparo/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T15:48:24-03:00"
+   "titulo": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
+   "resumo": "Veja as 20 dezenas sorteadas no concurso 3008 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T21:12:46-03:00"
   },
   {
-   "titulo": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "resumo": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-04T15:09:49-03:00"
+   "titulo": "Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro",
+   "resumo": "Ministro Alexandre de Moraes vai avaliar se e como ex-presidente se enquadra nos parâmetros estabelecidos na lei The post Lei de Dosimetria pode reduzir inelegibilidade de Bolsonaro appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T21:09:18-03:00"
   },
   {
-   "titulo": "Samsung homologa baterias do Galaxy S27 no Brasil",
-   "resumo": "Documentação obtida pelo Tecnoblog indica que Galaxy S27 Pro e Galaxy S27 Ultra receberão baterias maiores. Samsung homologa baterias do Galaxy S27 no Brasil",
-   "link": "https://tecnoblog.net/noticias/samsung-homologa-duas-baterias-para-o-galaxy-s27-no-brasil/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T14:49:23-03:00"
+   "titulo": "Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7)",
+   "resumo": "O prêmio estimado era de R$ 2 milhões The post Lotofácil hoje, concurso 3848: confira o resultado sorteado neste segunda (7) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3848-confira-o-resultado-sorteado-neste-segunda-7/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T21:07:57-03:00"
   },
   {
-   "titulo": "Sony vai vender PlayStation 5 recondicionado nos EUA",
-   "resumo": "Cada pacote custa US$ 100 a menos que a versão nova na loja oficial. Envios devem começar em 18 de dezembro. Sony vai vender PlayStation 5 recondicionado nos EUA",
-   "link": "https://tecnoblog.net/noticias/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T14:32:45-03:00"
+   "titulo": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
+   "resumo": "O prêmio estimado era de R$ 5,2 milhões The post Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T21:03:39-03:00"
   },
   {
-   "titulo": "Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
-   "resumo": "A Microsoft incluiu o conjunto de drivers FireWire (IEEE 1394) na lista de recursos obsoletos do Windows. Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
-   "link": "https://tecnoblog.net/noticias/lembra-das-conexoes-firewire-elas-estao-sendo-largadas-pelo-windows/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T14:13:36-03:00"
-  },
-  {
-   "titulo": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "resumo": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50...",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T13:16:11-03:00"
-  },
-  {
-   "titulo": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "resumo": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 509 # Comments: 340",
-   "link": "https://an.dywa.ng/ecc.html",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-04T13:00:11-03:00"
-  },
-  {
-   "titulo": "HN Jobs Trends",
-   "resumo": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 223 # Comments: 136",
-   "link": "https://hnjobs.mathieularose.com/",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-04T12:57:57-03:00"
-  },
-  {
-   "titulo": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "resumo": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 237 # Comments: 98",
-   "link": "https://cleanyour.tv",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-04T12:44:29-03:00"
-  },
-  {
-   "titulo": "Mercado Livre nega vazamento massivo de dados de clientes",
-   "resumo": "Posts no X/Twitter alegavam exposição de dados pessoais e CVV de cartões. Empresa diz que acusações são falsas. Mercado Livre nega vazamento massivo de dados de clientes",
-   "link": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T12:43:36-03:00"
-  },
-  {
-   "titulo": "Lenovo IdeaPad Slim 3i com 16 GB RAM fica 28% mais barato antes das férias",
-   "resumo": "Lenovo IdeaPad Slim 3i com painel OLED e chip Intel Core 5 recebe desconto com cupom e pagamento via Pix no Magazine Luiza Lenovo IdeaPad Slim 3i com 16 GB RAM fica 28% mais barato antes das férias",
-   "link": "https://tecnoblog.net/achados/lenovo-ideapad-slim-3i-com-16-gb-ram-fica-28-mais-barato-antes-das-ferias/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T12:18:38-03:00"
-  },
-  {
-   "titulo": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "resumo": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent...",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-04T12:00:10-03:00"
-  },
-  {
-   "titulo": "Presente de Natal: Notebook Asus Vivobook 15 sai com preço de Black Friday",
-   "resumo": "Asus Vivobook 15 tem processador AMD Ryzen 7 e SSD de 512 GB; notebook para consumo de conteúdos sai 28% mais em conta no Pix com cupom exclusivo Amazon Prime Presente de Natal: Notebook Asus Vivobook 15 sai com preço de Black Friday",
-   "link": "https://tecnoblog.net/achados/presente-de-natal-notebook-asus-vivobook-15-sai-com-preco-de-black-friday/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-04T11:42:47-03:00"
-  },
-  {
-   "titulo": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "resumo": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-04T11:15:23-03:00"
-  },
-  {
-   "titulo": "OpenEMR healthcare software bugs exploited for credential theft",
-   "resumo": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-04T10:05:24-03:00"
-  },
-  {
-   "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "resumo": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed....",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T09:02:04-03:00"
-  },
-  {
-   "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "resumo": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop...",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T08:36:14-03:00"
-  },
-  {
-   "titulo": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "resumo": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was...",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T08:01:47-03:00"
-  },
-  {
-   "titulo": "Hackers now exploiting critical Veeam flaws patched in August",
-   "resumo": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-04T07:50:25-03:00"
-  },
-  {
-   "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "resumo": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced...",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T06:56:39-03:00"
-  },
-  {
-   "titulo": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "resumo": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine...",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T04:26:58-03:00"
-  },
-  {
-   "titulo": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "resumo": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the...",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T04:08:57-03:00"
-  },
-  {
-   "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known...",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-04T01:19:14-03:00"
-  },
-  {
-   "titulo": "Managed Secrets with Spring Vault revisited",
-   "resumo": "Managing Secrets with Vault was our first blog post on how Vault helps to manage secrets at scale. Here we are again, 10 years later. This blog post is first of two parts on managed secrets and managed certificates, a topic that looked rather innocent when we...",
-   "link": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+   "titulo": "This Week in Spring - December 8th, 2026",
+   "resumo": "Hi, Spring fans! I’m in beautiful Brisbane for the amazing YOW! show. It’s summertime here in the southern hemisphere, so the experience is doubly great: fantastic content indoors and great fun outdoors. It’s been a bit hectic for me, though, because while...",
+   "link": "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
    "fonte": "Spring Blog",
    "categoria": "dev",
-   "data": "2026-12-03T21:00:00-03:00"
+   "data": "2026-12-07T21:00:00-03:00"
   },
   {
-   "titulo": "A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg",
-   "resumo": "Hi, Spring fans! At Vaadin Create 2026 in Barcelona, this episode captures a fast-paced, highly energized conversation with Vaadin's Leif Åstrand and Marcus Hellberg about the future of software development in the age of AI. From the conference floor to the...",
-   "link": "https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin",
-   "fonte": "Spring Blog",
-   "categoria": "dev",
-   "data": "2026-12-02T21:00:00-03:00"
+   "titulo": "ISA Energia (ISAE4) pagará R$ 425,6 milhões em JCP; veja quem tem direito",
+   "resumo": "A ISA Energia (ISAE3; ISAE4) pagará R$ 425,6 milhões em juros sobre capital próprio (JCP) aos acionistas, o equivalente a R$ 0,605149 por ação, considerando papéis ordinários e preferenciais. O valor será distribuído em quatro parcelas e está sujeito à...",
+   "link": "https://www.moneytimes.com.br/isa-energia-isae4-pagara-r-4256-milhoes-em-jcp-veja-quem-tem-direito-rnda/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T20:13:43-03:00"
   },
   {
-   "titulo": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
-   "resumo": "On behalf of the Spring AI team, I'm excited to introduce Spring AI Agent, a new project that brings type-safe agentic foundations to Java and Kotlin. An agent is a model plus a harness, and Spring AI already lets you build one with ChatClient . The recently...",
-   "link": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+   "titulo": "Governo defende pacote fiscal, mas economistas criticam “mais do mesmo”; ASSISTA",
+   "resumo": "Primeira noite do evento gratuito do InfoMoney discutiu o cenário econômico e político do país no início do novo mandato, incluindo o novo pacote fiscal, com Guilherme Mello, Gustavo Franco, Jeferson Bittencourt e Caio Megale The post Governo defende pacote...",
+   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T20:05:20-03:00"
+  },
+  {
+   "titulo": "Direcional (DIRR3) faz acordo para ter 30% da Pacaembu Construtora",
+   "resumo": "Direcional (DIRR3) e Pacaembu assinaram memorando de entendimentos não vinculante para uma potencial parceria estratégica, informaram as duas companhias em fato relevante conjunto divulgado nesta segunda-feira. A transação tem como objetivo uma parceria entre...",
+   "link": "https://www.moneytimes.com.br/direcional-dirr3-faz-acordo-para-ter-30-da-pacaembu-construtora/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T20:04:27-03:00"
+  },
+  {
+   "titulo": "BC anuncia rolagem de swaps cambiais de fevereiro",
+   "resumo": "De acordo com o BC, ‌as condições de ​cada leilão serão anunciadas por meio de comunicado The post BC anuncia rolagem de swaps cambiais de fevereiro appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T19:57:52-03:00"
+  },
+  {
+   "titulo": "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
+   "resumo": "Ao InfoMoney, ex-presidente do BC defende que governo deve provar que é possível unir equilíbrio das contas públicas e combate à pobreza, e faz críticas após anúncio de novo pacote fiscal The post Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz...",
+   "link": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-07T19:49:47-03:00"
+  },
+  {
+   "titulo": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "resumo": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-07T19:32:02-03:00"
+  },
+  {
+   "titulo": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "resumo": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-07T19:15:18-03:00"
+  },
+  {
+   "titulo": "Moto G86 (512 GB) com POLED de 120 Hz despenca 45% antes do Natal",
+   "resumo": "Smartphone intermediário da Motorola leva tela com cores vivas e contraste definido às imagens. Oferta na Amazon oferece cupom de desconto válido somente pelo aplicativo Moto G86 (512 GB) com POLED de 120 Hz despenca 45% antes do Natal",
+   "link": "https://tecnoblog.net/achados/moto-g86-512-gb-com-poled-de-120-hz-despenca-45-antes-do-natal/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T19:07:19-03:00"
+  },
+  {
+   "titulo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam",
+   "resumo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam A indústria de hardware se prepara para receber novas gerações de processadores por parte das duas grandes players. A Intel já deixou claro que lançará a 4ª geração de CPUs Core...",
+   "link": "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T19:05:03-03:00"
+  },
+  {
+   "titulo": "C&A (CEAB3) adota escala 5×2 em todas as suas lojas no Brasil",
+   "resumo": "A C&A (CEAB3) passou a adotar nesta segunda-feira, 7, a escala de trabalho 5×2 em todas as suas 345 lojas no Brasil. A obrigatoriedade do modelo está prevista para 16 de dezembro, quando a jornada semanal máxima será reduzida de 44 para 42 horas. A decisão...",
+   "link": "https://www.moneytimes.com.br/ca-ceab3-adota-escala-5x2-em-todas-as-suas-lojas-no-brasil-pads/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T19:04:50-03:00"
+  },
+  {
+   "titulo": "Fertilizantes Tocantins reduz fatia na AgroGalaxy (AGXY3) após conversão de dívida em ações",
+   "resumo": "A Fertilizantes Tocantins (FTO) reduziu sua participação acionária na AgroGalaxy (AGXY3) após receber ações da companhia por meio da conversão de debêntures prevista no plano de recuperação judicial da empresa. Segundo comunicado divulgado pela AgroGalaxy...",
+   "link": "https://www.moneytimes.com.br/fertilizantes-tocantins-reduz-fatia-na-agrogalaxy-agxy3-apos-conversao-de-divida-em-acoes-pads/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T18:43:10-03:00"
+  },
+  {
+   "titulo": "Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69",
+   "resumo": "Nesta segunda-feira (7), os investidores locais aumentaram o prêmio de risco com o anúncio do segundo pacote de medidas fiscais e o Ibovespa (IBOV) completou a quinta sessão consecutiva de perdas. O principal índice da bolsa brasileira terminou as negociações...",
+   "link": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T18:35:18-03:00"
+  },
+  {
+   "titulo": "Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%",
+   "resumo": "Depois da XP, foi a vez do Bank of America (BofA) revisar a visão sobre a Petrobras (PETR4). O banco reduziu o preço-alvo das ações preferenciais de R$ 72 para R$ 65. Para os ADRs (American Depositary Receipt ou Recibo de Depósito Americano), o alvo passou de...",
+   "link": "https://www.moneytimes.com.br/petrobras-petr4-bofa-corta-preco-alvo-mas-projeta-dividendos-de-14-ccgg/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-07T18:33:14-03:00"
+  },
+  {
+   "titulo": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "resumo": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 370 # Comments: 77",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-07T18:06:26-03:00"
+  },
+  {
+   "titulo": "Sony lança novo modelo de PlayStation Portal com armazenamento interno",
+   "resumo": "Sony lança novo modelo de PlayStation Portal com armazenamento interno A Sony Interactive Entertainment (SIE) lançará uma nova versão do PlayStation Portal nesta quinta-feira (10), com um diferencial que chamou a atenção de muitos usuários: o dispositivo,...",
+   "link": "https://canaltech.com.br/games/sony-lanca-novo-modelo-de-playstation-portal-com-armazenamento-interno/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T17:48:00-03:00"
+  },
+  {
+   "titulo": "Motorola Edge 70 Fusion Plus (512 GB) volta ao preço da Black no Magalu",
+   "resumo": "Motorola Edge 70 Fusion Plus com chip Snapdragon e bateria de até 39 horas fica mais barato com cupom e pagamento via Pix no Magalu Motorola Edge 70 Fusion Plus (512 GB) volta ao preço da Black no Magalu",
+   "link": "https://tecnoblog.net/achados/motorola-edge-70-fusion-plus-512-gb-volta-ao-preco-da-black-no-magalu/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T17:35:37-03:00"
+  },
+  {
+   "titulo": "LG Energy Solution cyberattack disrupts global production",
+   "resumo": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-07T17:30:40-03:00"
+  },
+  {
+   "titulo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido",
+   "resumo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido A Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades ....",
+   "link": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T17:04:00-03:00"
+  },
+  {
+   "titulo": "BYD derruba preço e SUV elétrico sai mais barato que Yaris Cross",
+   "resumo": "BYD derruba preço e SUV elétrico sai mais barato que Yaris Cross A BYD resolveu radicalizar para impulsionar as vendas do Yuan Pro, seu SUV elétrico de entrada. Para isso, começou dezembro com uma condição comercial que derrubou o preço do modelo , que...",
+   "link": "https://canaltech.com.br/carros/byd-derruba-preco-e-suv-eletrico-sai-mais-barato-que-yaris-cross/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T17:02:00-03:00"
+  },
+  {
+   "titulo": "Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas",
+   "resumo": "Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas A onda de retrospectivas ganhou mais uma opção: o Google Fotos liberou o Recap de 2026 nesta segunda-feira (07) com os principais destaques do ano entre as fotos e vídeos de cada conta....",
+   "link": "https://canaltech.com.br/apps/google-fotos-libera-retrospectiva-de-2026-com-selfies-e-viagens-favoritas/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T17:00:04-03:00"
+  },
+  {
+   "titulo": "Brasil cria novas regras para acabar com bagunça de fios nos postes",
+   "resumo": "Brasil cria novas regras para acabar com bagunça de fios nos postes Foi sancionada nesta segunda-feira (7) a Lei nº 15.570/2026 , que estabelece novas regras para organizar os cabos de internet e telefonia instalados nos postes de energia em todo o Brasil....",
+   "link": "https://canaltech.com.br/telecom/brasil-cria-novas-regras-para-acabar-com-bagunca-de-fios-nos-postes/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T16:55:23-03:00"
+  },
+  {
+   "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "resumo": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 245 # Comments: 82",
+   "link": "https://cohere.com/blog/transcribe-2",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-07T16:49:54-03:00"
+  },
+  {
+   "titulo": "iPhone 16 Plus recebe um dos melhores descontos registrados em até 12x sem juros",
+   "resumo": "iPhone 16 Plus de 128 GB com Apple Intelligence e tela OLED tem queda no preço com cupom exclusivo para o aplicativo da Amazon iPhone 16 Plus recebe um dos melhores descontos registrados em até 12x sem juros",
+   "link": "https://tecnoblog.net/achados/iphone-16-plus-recebe-um-dos-melhores-descontos-registrados-em-ate-12x-sem-juros/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T16:39:41-03:00"
+  },
+  {
+   "titulo": "Mercado Pago libera dólar digital sem IOF para usar no cartão",
+   "resumo": "Cartão Global usa Meli Dólar para pagar compras em mais de 130 moedas. Recurso funciona com o cartão que o cliente já tem, sem exigir outra conta. Mercado Pago libera dólar digital sem IOF para usar no cartão",
+   "link": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T16:38:23-03:00"
+  },
+  {
+   "titulo": "Driver open source promete liberar o potencial das GPUs Nvidia no Windows",
+   "resumo": "Projeto nvdriver-windows visa oferecer um driver alternativo de código-aberto e sem \"travas\" para placas de vídeo Nvidia em PCs com Windows. Driver open source promete liberar o potencial das GPUs Nvidia no Windows",
+   "link": "https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T16:08:18-03:00"
+  },
+  {
+   "titulo": "Esta fonte para computador quer dificultar o trabalho da IA",
+   "resumo": "Sans AI troca caracteres por códigos ocultos sem alterar a aparência do texto para leitores humanos. Esta fonte para computador quer dificultar o trabalho da IA",
+   "link": "https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T15:51:28-03:00"
+  },
+  {
+   "titulo": "O que é Dolby Atmos? Entenda como aproveitar a tecnologia de imersão em áudio",
+   "resumo": "Criado para o cinema, o Dolby Atmos leva o som tridimensional para smart TVs, soundbars, consoles, celulares e fones de ouvido O que é Dolby Atmos? Entenda como aproveitar a tecnologia de imersão em áudio",
+   "link": "https://tecnoblog.net/responde/o-que-e-o-dolby-atmos-como-ouvir-alem-do-cinema/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T15:49:32-03:00"
+  },
+  {
+   "titulo": "Thank You HN: Six Years of Mathematics",
+   "resumo": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I...",
+   "link": "https://news.ycombinator.com/item?id=50798828",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-07T15:46:09-03:00"
+  },
+  {
+   "titulo": "HashiCorp GitHub breach exposes keys used to publish software",
+   "resumo": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-07T15:25:28-03:00"
+  },
+  {
+   "titulo": "New York Times compra o Letterboxd por R$ 1,9 bilhão",
+   "resumo": "Rede social de cinema seguirá gratuita, com anúncios e assinaturas opcionais. Negócio ainda depende de aprovação regulatória. New York Times compra o Letterboxd por R$ 1,9 bilhão",
+   "link": "https://tecnoblog.net/noticias/new-york-times-compra-o-letterboxd-por-r-19-bilhao/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-07T15:10:24-03:00"
+  },
+  {
+   "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "resumo": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations...",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T14:50:04-03:00"
+  },
+  {
+   "titulo": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "resumo": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at...",
+   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fonte": "GitHub Blog",
+   "categoria": "dev",
+   "data": "2026-12-07T13:54:29-03:00"
+  },
+  {
+   "titulo": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "resumo": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's...",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T13:12:42-03:00"
+  },
+  {
+   "titulo": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "resumo": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate...",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-07T12:00:10-03:00"
+  },
+  {
+   "titulo": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "resumo": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and...",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T10:44:30-03:00"
+  },
+  {
+   "titulo": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "resumo": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of...",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T09:56:26-03:00"
+  },
+  {
+   "titulo": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "resumo": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself...",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T08:39:40-03:00"
+  },
+  {
+   "titulo": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "resumo": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various...",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T05:28:10-03:00"
+  },
+  {
+   "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "resumo": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session...",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T03:16:21-03:00"
+  },
+  {
+   "titulo": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "resumo": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has...",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-07T02:42:14-03:00"
+  },
+  {
+   "titulo": "Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze",
+   "resumo": "Join Dan Vega and DaShaun Carter for the latest updates from the Spring Ecosystem. This week, Dan and DaShaun are joined by Sébastien Deleuze to discover Spring AI Agent, a new project from the Spring team. It brings type-safe agents, graph-based...",
+   "link": "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32",
    "fonte": "Spring Blog",
    "categoria": "dev",
-   "data": "2026-12-02T21:00:00-03:00"
+   "data": "2026-12-06T21:00:00-03:00"
   }
  ],
  "fontes_com_erro": []
