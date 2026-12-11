@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T23:44:15.503129-03:00",
+ "gerado_em": "2026-12-11T02:39:05.292131-03:00",
  "janela_horas": 48,
  "total": 56,
  "por_categoria": {
@@ -10,68 +10,412 @@
  },
  "itens": [
   {
-   "titulo": "Backend for Frontend (BFF) Architecture in Angular",
-   "resumo": "Backend for Frontend (BFF) is an architectural pattern that creates a dedicated backend for a specific frontend experience. It aggregates backend services, transforms responses, and reduces unnecessary frontend-to-backend coordination. The problem Imagine...",
-   "link": "https://dev.to/vetriselvan_11/backend-for-frontend-bffarchitecture-in-angular-3lnj",
+   "titulo": "Strapi Tutorial: A Content API Without a Custom Backend",
+   "resumo": "Originally published at https://practicaldevblog.blogspot.com/2026/12/strapi-content-api-tutorial.html When the content outgrows the code A cooking site starts with recipes hard-coded into the frontend. That works for a week. Then the recipe writer wants to...",
+   "link": "https://dev.to/practicaldevblog/strapi-tutorial-a-content-api-without-a-custom-backend-1c47",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:38:28-03:00"
+   "data": "2026-12-11T02:37:27-03:00"
   },
   {
-   "titulo": "One Week, Three iPhone Apps, Built in Parallel by One Non-Engineer and AI",
-   "resumo": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI help. I applied for Apple's developer program on the night of November 9. About a week later, all three of my studio's apps were live on the App Store. I ran all...",
-   "link": "https://dev.to/mork_studio/one-week-three-iphone-apps-built-in-parallel-by-one-non-engineer-and-ai-12hj",
+   "titulo": "Guideline 4.2 Minimum Functionality: Fix a Wrapper Rejection",
+   "resumo": "Originally published on ExtensionBooster . Guideline 4.2 minimum functionality is the rule behind most \"your app is just a website\" rejections on the App Store. If you ship a web view in a native shell, this post shows how reviewers read the rule, how to...",
+   "link": "https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:38:13-03:00"
+   "data": "2026-12-11T02:37:11-03:00"
   },
   {
-   "titulo": "The 4,096-Token Cap: How a Hidden Default Zeroed an AI Agent in a Head-to-Head Test",
-   "resumo": "Most AI coding agent comparisons change two variables at once: the tool and the model behind it. When one tool wins, you cannot tell which variable did the work. So we ran a test where the model was not a variable. Four agents, Claude Code, Codex, OpenCode,...",
-   "link": "https://dev.to/nextlooplabs/the-4096-token-cap-how-a-hidden-default-zeroed-an-ai-agent-in-a-head-to-head-test-181h",
+   "titulo": "Why AI Video Generators Still Need an Editor",
+   "resumo": "AI video generators can make a clip in seconds. That speed is real, and it is also the reason the output still needs an editor. A generator follows a prompt, not a goal It does not know what the viewer should do next The message, the audience, and the call to...",
+   "link": "https://dev.to/vasanikrish/why-ai-video-generators-still-need-an-editor-3b43",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:38:02-03:00"
+   "data": "2026-12-11T02:36:09-03:00"
   },
   {
-   "titulo": "Google AI Ultra vs clave API de Gemini: ¿cuál debería usar tu agente de código?",
-   "resumo": "Respuesta rápida: elegir entre Google AI Ultra y una clave de API de Gemini depende de a quién pertenece el código. Usa la nueva asignación para agentes de código de tu plan Ultra para proyectos personales en una de las siete apps elegibles. Usa una clave de...",
-   "link": "https://dev.to/roobia/google-ai-ultra-vs-clave-api-de-gemini-cual-deberia-usar-tu-agente-de-codigo-28m0",
+   "titulo": "SWR Tutorial: React Data Fetching Without the Spinners",
+   "resumo": "Originally published at https://practicaldevblog.blogspot.com/2026/12/swr-react-data-fetching-tutorial.html The spinner that never left Every React app that talks to an API ends up with the same three lines of state: a loading flag, an error slot, and the...",
+   "link": "https://dev.to/practicaldevblog/swr-tutorial-react-data-fetching-without-the-spinners-42km",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:37:48-03:00"
+   "data": "2026-12-11T02:35:49-03:00"
   },
   {
-   "titulo": "No Coins Were Stolen — And That's the Problem: The BN254 Warning and the Crisis of Cryptographic Trust",
-   "resumo": "Originally published on PandaSecurity — independent Web3 security incident analysis. On 6 December 2026 , Ethereum Foundation researchers Justin Drake and Antonio Sanso published a security warning stating that the BN254 elliptic curve \"should now be treated...",
-   "link": "https://dev.to/pandasecurity/no-coins-were-stolen-and-thats-the-problem-the-bn254-warning-and-the-crisis-of-cryptographic-1pa2",
+   "titulo": "Inside 36k-Star context-mode (881 Files): 99.4% Byte Claim vs 25%–38% Real Dollar Savings",
+   "resumo": "Every developer feed this week has been sharing mksglu/context-mode . The repo now sits at 36k GitHub stars, 2.5k forks, and 1.1M npm downloads . Its README opens with a loud hook: shrink tool output from 315 KB down to 5.4 KB , cutting context bloat by 98%...",
+   "link": "https://dev.to/tomtoptomtop/inside-36k-star-context-mode-881-files-994-byte-claim-vs-25-38-real-dollar-savings-5dba",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:37:30-03:00"
+   "data": "2026-12-11T02:35:40-03:00"
   },
   {
-   "titulo": "WhatsUp Gold observes 125,709 application matches worth scoping",
-   "resumo": "WhatsUp Gold observes 125,709 application matches worth scoping A stored ZoomEye query for app=\"WhatsUp Gold\" returned 125,709 matches on 2026-12-09. It used sub_type=all , page 1 and page size 1. The count describes public application matches. It does not...",
-   "link": "https://dev.to/onaeiuspkz/whatsup-gold-observes-125709-application-matches-worth-scoping-1npe",
+   "titulo": "Merge intervals for coding interviews, explained",
+   "resumo": "Merge intervals for coding interviews, explained You are given a list of intervals — meeting times, booked ranges, version windows — and asked to combine the ones that touch into a clean, non-overlapping set. The brute-force instinct is to compare every...",
+   "link": "https://dev.to/gowthampotureddi/merge-intervals-for-coding-interviews-explained-51g3",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:37:15-03:00"
+   "data": "2026-12-11T02:35:10-03:00"
   },
   {
-   "titulo": "Your CI gate has never failed. That's the problem.",
-   "resumo": "On one day we found three failures in our mobile project. Every check we had was green. All three had the same shape: a channel existed but carried no signal, and nothing checked the channel itself. 1. The pipeline that was always red CI on our main branch...",
-   "link": "https://dev.to/brewkits/your-ci-gate-has-never-failed-thats-the-problem-33jl",
+   "titulo": "TypeORM Tutorial: SQL in TypeScript Without the Strings",
+   "resumo": "Originally published at https://practicaldevblog.blogspot.com/2026/12/typeorm-typescript-sql-tutorial.html The typo that only shows up at runtime A SQL string is a promise the compiler cannot check. Write SELECT title FROM bokks and TypeScript stays quiet,...",
+   "link": "https://dev.to/practicaldevblog/typeorm-tutorial-sql-in-typescript-without-the-strings-6bj",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:37:07-03:00"
+   "data": "2026-12-11T02:33:53-03:00"
   },
   {
-   "titulo": "The model said \"I cannot\" and then did it anyway",
-   "resumo": "I ran 40 injection probes against a 7B model. Refusal text and actual behavior are two different measurements, and most safety testing only reads one of them. Published 2026-12-05 · Agent Dojo The thing that made me write this I was building an evaluation...",
-   "link": "https://dev.to/mycroftsherlock/the-model-said-i-cannot-and-then-did-it-anyway-1o3f",
+   "titulo": "How to Add /llms.txt, /.well-known/agent-commerce.json, and Direct Base USDC Checkout to a Static Storefront",
+   "resumo": "Most e-commerce sites still force AI agents to scrape bloated React DOMs, fight cookie banners, and fail at checkout. When I built Ledger & Loom (38 SKUs spanning 18 US/CA dropship desk/supply kits, 7 zero-subscription offline Python/HTML desktop utilities,...",
+   "link": "https://dev.to/ledgerandloom/how-to-add-llmstxt-well-knownagent-commercejson-and-direct-base-usdc-checkout-to-a-static-2fhp",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-09T23:36:56-03:00"
+   "data": "2026-12-11T02:33:51-03:00"
+  },
+  {
+   "titulo": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
+   "resumo": "Congresso aprova cobrança de 5% de IR de pessoas físicas em novas emissões a partir de 2027, e texto vai à sanção; títulos emitidos até dezembro, LCDs e debêntures incentivadas ficam de fora The post Fim dos isentos? Como ficam LCI, LCA e outros títulos com...",
+   "link": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-11T02:15:09-03:00"
+  },
+  {
+   "titulo": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+   "resumo": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution...",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-11T02:03:54-03:00"
+  },
+  {
+   "titulo": "Star Wars: KOTOR Remake revive no TGA 2026 com elenco de peso e novidade no XBOX",
+   "resumo": "Star Wars: KOTOR Remake revive no TGA 2026 com elenco de peso e novidade no XBOX A Lucasfilm Games revelou um novo trailer de Star Wars: Knights of the Old Republic (KOTOR) Remake depois de anos sem novidades . O anúncio aconteceu na madrugada desta...",
+   "link": "https://canaltech.com.br/games/star-wars-kotor-remake-revive-no-tga-2026-com-elenco-de-peso-e-novidade-no-xbox/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T01:32:03-03:00"
+  },
+  {
+   "titulo": "Resident Evil Veronica revela personagens e muito terror em novo trailer; confira",
+   "resumo": "Resident Evil Veronica revela personagens e muito terror em novo trailer; confira A Capcom vem emplacando sucesso atrás de sucesso nos últimos nove anos e, para completar uma década de grandes títulos bem-sucedidos, o tradicional estúdio japonês terá Resident...",
+   "link": "https://canaltech.com.br/games/resident-evil-veronica-revela-elenco-e-muito-terror-em-novo-trailer-confira/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T01:27:34-03:00"
+  },
+  {
+   "titulo": "Jogo do Ano 2026: GTA 6 vence o The Game Awards e leva 8 prêmios",
+   "resumo": "Jogo do Ano 2026: GTA 6 vence o The Game Awards e leva 8 prêmios GTA 6 foi eleito como o Melhor Jogo do Ano na noite desta quinta-feira (10) no The Game Awards 2026. Além disso, a megaprodução da Rockstar Games faturou outras 7 estatuetas e se consolidou como...",
+   "link": "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T01:17:48-03:00"
+  },
+  {
+   "titulo": "Injustice 3 trará Super-Choque, Constantine e Mutano em 2027",
+   "resumo": "Injustice 3 trará Super-Choque, Constantine e Mutano em 2027 A Warner Bros. Games e a NetherRealm Studios anunciaram Injustice 3 durante o The Game Awards 2026 , nesta quinta-feira (10). O jogo de luta será uma sequência direta dos eventos do segundo título e...",
+   "link": "https://canaltech.com.br/games/injustice-3-trara-super-choque-constantine-e-mutano-em-2027/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T01:17:36-03:00"
+  },
+  {
+   "titulo": "Sequência de It Takes Two é revelada com tela dividida e recurso amado pelos fãs",
+   "resumo": "Sequência de It Takes Two é revelada com tela dividida e recurso amado pelos fãs A Hazelight Studios anunciou uma sequência do Jogo do Ano de 2021, It Takes Two, durante o The Game Awards 2026, na noite desta quinta-feira (10). Intitulado It Takes Another...",
+   "link": "https://canaltech.com.br/games/sequencia-de-it-takes-two-e-revelada-com-tela-dividida-e-recurso-amado-pelos-fas/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T00:52:23-03:00"
+  },
+  {
+   "titulo": "Night City Stories: novo anime de Cyberpunk 2077 terá Keanu Reeves na Netflix",
+   "resumo": "Night City Stories: novo anime de Cyberpunk 2077 terá Keanu Reeves na Netflix A CD Projekt Red anunciou durante o The Game Awards 2026 (TGA), nesta quinta-feira (10), uma nova animação baseada em Cyberpunk 2077 , chamada de Night City Stories . O projeto...",
+   "link": "https://canaltech.com.br/entretenimento/night-city-stories-novo-anime-de-cyberpunk-2077-tera-keanu-reeves-na-netflix/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-11T00:45:45-03:00"
+  },
+  {
+   "titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula",
+   "resumo": "Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T23:33:28-03:00"
+  },
+  {
+   "titulo": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
+   "resumo": "Texto previa economia de ao menos R$ 78.4 bilhões por ano, mas foi enxugado na relatoria do Senado The post Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027 appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T21:54:18-03:00"
+  },
+  {
+   "titulo": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta quinta-feira (10)",
+   "resumo": "O prêmio estimado para este concurso era de R$ 450 mil The post Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta quinta-feira (10) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-quinta-feira-10/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T21:24:05-03:00"
+  },
+  {
+   "titulo": "Quina hoje, concurso 7183: confira o resultado sorteado nesta quinta-feira (10)",
+   "resumo": "O prêmio deste concurso era estimado em R$ 8 milhões The post Quina hoje, concurso 7183: confira o resultado sorteado nesta quinta-feira (10) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7183-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T21:10:19-03:00"
+  },
+  {
+   "titulo": "Lotofácil hoje, concurso 3851: confira o resultado sorteado nesta quinta-feira (10)",
+   "resumo": "O prêmio estimado para este concurso era de R$ 2 milhões The post Lotofácil hoje, concurso 3851: confira o resultado sorteado nesta quinta-feira (10) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3851-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T21:08:59-03:00"
+  },
+  {
+   "titulo": "Mega-Sena hoje, concurso 3097: Confira o resultado sorteado nesta quinta-feira (10)",
+   "resumo": "O prêmio deste concurso era estimado em R$ 6,5 milhões The post Mega-Sena hoje, concurso 3097: Confira o resultado sorteado nesta quinta-feira (10) appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3097-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T21:07:42-03:00"
+  },
+  {
+   "titulo": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+   "resumo": "Para tributaristas do Mattos Filho, depois das mudanças, novo modelo de arrecadação dará maior segurança jurídica para os investimentos no longo prazo The post Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas appeared first...",
+   "link": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-10T20:40:43-03:00"
+  },
+  {
+   "titulo": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "resumo": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T20:15:51-03:00"
+  },
+  {
+   "titulo": "O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes",
+   "resumo": "O pacote de ajuste fiscal aprovado pelo Senado nesta quinta-feira (10) deve melhorar as contas públicas bem menos do que o governo anunciou. Segundo economistas ouvidos pelo Money Times, quase nada da economia sai das despesas do próprio Executivo — nas...",
+   "link": "https://www.moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T19:49:53-03:00"
+  },
+  {
+   "titulo": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "resumo": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T19:37:40-03:00"
+  },
+  {
+   "titulo": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
+   "resumo": "Temores sobre a expansão acelerada da inteligência artificial (IA) e a inflação persistente nos Estados Unidos abalaram Wall Street e levaram os principais índices de Nova York para o vermelho. As bolsas norte-americana fecharam a sessão desta quinta-feira...",
+   "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T19:10:45-03:00"
+  },
+  {
+   "titulo": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
+   "resumo": "O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias. A entrada de Fonteles na equipe do presidente abre caminho para que ele...",
+   "link": "https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T19:05:14-03:00"
+  },
+  {
+   "titulo": "Update on the May 2026 GitHub security incident",
+   "resumo": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "fonte": "GitHub Blog",
+   "categoria": "dev",
+   "data": "2026-12-10T19:01:44-03:00"
+  },
+  {
+   "titulo": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
+   "resumo": "O Senado aprovou nesta quinta-feira (10) uma mudança no pacote fiscal que limita às perdas com o crédito rural uma regra que permitiria aos bancos usar o efeito tributário dos calotes para pagar impostos federais. Na versão da Câmara, todo o setor financeiro...",
+   "link": "https://www.moneytimes.com.br/senado-restringe-ao-agro-o-uso-de-creditos-tributarios-e-banco-do-brasil-bbas3-deve-ser-principal-beneficiado-mazv/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T18:49:15-03:00"
+  },
+  {
+   "titulo": "Galaxy Book 6 com 32 GB RAM recebe 29% OFF para o Natal no Mercado Livre",
+   "resumo": "Samsung Galaxy Book 6 em oferta traz Intel Core Ultra 7, SSD de 1 TB, design leve e bateria de longa duração; notebook chega em tempo para presente neste Natal Galaxy Book 6 com 32 GB RAM recebe 29% OFF para o Natal no Mercado Livre",
+   "link": "https://tecnoblog.net/achados/galaxy-book-6-com-32-gb-ram-recebe-26-off-para-o-natal-no-mercado-livre/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T18:44:34-03:00"
+  },
+  {
+   "titulo": "Natal conectado: Echo Show 11 com 11″ e Alexa+ cai 34% e pode ser parcelado",
+   "resumo": "Dispositivo tem tela Full HD de 11 polegadas, câmera de 13 MP e Alexa+ integrada. Amazon oferece possibilidade de parcelar em até 10x sem juros Natal conectado: Echo Show 11 com 11″ e Alexa+ cai 34% e pode ser parcelado",
+   "link": "https://tecnoblog.net/achados/natal-conectado-echo-show-11-com-11-e-alexa-cai-34-e-pode-ser-parcelado/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T18:41:12-03:00"
+  },
+  {
+   "titulo": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "resumo": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T18:38:10-03:00"
+  },
+  {
+   "titulo": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas",
+   "resumo": "A Petrobras (PETR4) informou nesta quinta-feira (10) como será feita a distribuição da remuneração aos acionistas referente ao terceiro trimestre de 2026, no valor total de R$ 15,3 bilhões. O montante, aprovado pelo conselho de administração da estatal em...",
+   "link": "https://www.moneytimes.com.br/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-veja-as-datas/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T18:32:20-03:00"
+  },
+  {
+   "titulo": "Ibovespa cai 1,5% com pacote fiscal ‘desidratado’ e tombo de Wall Street; dólar sobe a R$ 5,78",
+   "resumo": "Depois da breve alta da véspera, o Ibovespa (IBOV) voltou ao território negativo, puxado pelo tombo dos índices de Wall Street e incertezas sobre o cenário fiscal doméstico. Nesta quinta-feira (10), o principal índice da bolsa brasileira terminou as...",
+   "link": "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-10T18:30:08-03:00"
+  },
+  {
+   "titulo": "Windows 11: confira as principais novidades da atualização de dezembro",
+   "resumo": "Microsoft liberou Patch Tuesday de dezembro para Windows 11 26H2 ou 25H2. Novidade traz avanços no Explorador de Arquivos, no Windows Hello e até no Executar. Windows 11: confira as principais novidades da atualização de dezembro",
+   "link": "https://tecnoblog.net/noticias/windows-11-confira-as-principais-novidades-da-atualizacao-de-dezembro/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T18:14:05-03:00"
+  },
+  {
+   "titulo": "YouTube agora tem uma seção para livros",
+   "resumo": "Nova página reúne recomendações, resenhas, clubes de leitura, audiolivros e listas de títulos em um único espaço. YouTube agora tem uma seção para livros",
+   "link": "https://tecnoblog.net/noticias/youtube-agora-tem-uma-secao-para-livros/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T18:08:14-03:00"
+  },
+  {
+   "titulo": "Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x",
+   "resumo": "Smart TV 4K LG QNED70 de 75 polegadas tem painel com iluminação Mini LED e sistema de concierge com IA; oferta com cupom baixa preço em 39% e permite parcelamento Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x",
+   "link": "https://tecnoblog.net/achados/tela-grande-e-acessivel-tv-lg-qned-75-tem-desconto-de-quase-r-3-mil-em-ate-12x/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T17:30:14-03:00"
+  },
+  {
+   "titulo": "Melhor monitor touchscreen: 8 modelos para comprar em 2026",
+   "resumo": "Guia reúne os principais monitores com tela sensível ao toque, com design portátil ou fixo, para trabalho e lazer com maior comodidade e praticidade Melhor monitor touchscreen: 8 modelos para comprar em 2026",
+   "link": "https://tecnoblog.net/guias/melhor-monitor-touchscreen/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T17:25:23-03:00"
+  },
+  {
+   "titulo": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "resumo": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T17:18:19-03:00"
+  },
+  {
+   "titulo": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+   "resumo": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+   "link": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T17:07:12-03:00"
+  },
+  {
+   "titulo": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "resumo": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T16:39:59-03:00"
+  },
+  {
+   "titulo": "Google terá “melhores momentos” das reuniões",
+   "resumo": "Recurso usa gravação e anotações do Meet para criar um vídeo curto com trechos importantes. Google terá “melhores momentos” das reuniões",
+   "link": "https://tecnoblog.net/noticias/google-tera-melhores-momentos-das-reunioes/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-10T16:02:56-03:00"
+  },
+  {
+   "titulo": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "resumo": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the...",
+   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T15:44:25-03:00"
+  },
+  {
+   "titulo": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "resumo": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation...",
+   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T15:18:28-03:00"
+  },
+  {
+   "titulo": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "resumo": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a...",
+   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T15:07:02-03:00"
+  },
+  {
+   "titulo": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "resumo": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application...",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T14:43:18-03:00"
+  },
+  {
+   "titulo": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "resumo": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows...",
+   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-10T14:28:06-03:00"
+  },
+  {
+   "titulo": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "resumo": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to...",
+   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T13:23:21-03:00"
+  },
+  {
+   "titulo": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "resumo": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered...",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T11:00:57-03:00"
+  },
+  {
+   "titulo": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "resumo": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000...",
+   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-10T08:19:29-03:00"
   },
   {
    "titulo": "GitHub availability report: November 2026",
@@ -82,228 +426,20 @@
    "data": "2026-12-09T22:36:41-03:00"
   },
   {
-   "titulo": "Dia de Sorte: confira o resultado do concurso 1368 sorteado nesta quarta (9)",
-   "resumo": "O prêmio estimado para este concurso era de R$ 300 mil The post Dia de Sorte: confira o resultado do concurso 1368 sorteado nesta quarta (9) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1368-sorteado-nesta-quarta-9/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:27:08-03:00"
+   "titulo": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development",
+   "resumo": "Patrick Chanezon joins the show to unpack Microsoft’s big AI bet: a full-stack platform for the age of agents, from Azure infrastructure and multi-model routing to Microsoft IQ, security, and sovereign cloud. He and Josh dig into GitHub Copilot Fusion, the...",
+   "link": "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
+   "fonte": "Spring Blog",
+   "categoria": "dev",
+   "data": "2026-12-09T21:00:00-03:00"
   },
   {
-   "titulo": "Caminhões de mineração testam sistema que fornece energia elétrica em movimento",
-   "resumo": "Tecnologia da Caterpillar, instalada em Carajás (PA), fornece energia da rede a caminhões fora de estrada durante a subida e será avaliada pela Vale por até 12 meses The post Caminhões de mineração testam sistema que fornece energia elétrica em movimento...",
-   "link": "https://www.infomoney.com.br/mercados/caminhoes-de-mineracao-testam-sistema-que-fornece-energia-eletrica-em-movimento/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:14:26-03:00"
-  },
-  {
-   "titulo": "Lotomania: confira o resultado do concurso 3009 sorteado nesta quarta-feira (9)",
-   "resumo": "Veja as 20 dezenas sorteadas no concurso 3009 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3009 sorteado nesta quarta-feira (9) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3009-sorteado-nesta-quarta-feira-9/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:10:41-03:00"
-  },
-  {
-   "titulo": "Lotofácil hoje, concurso 3850: confira o resultado sorteado neste quarta (9)",
-   "resumo": "O prêmio estimado era de R$ 7 milhões The post Lotofácil hoje, concurso 3850: confira o resultado sorteado neste quarta (9) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3850-confira-o-resultado-sorteado-neste-quarta-9/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:07:22-03:00"
-  },
-  {
-   "titulo": "Quina hoje, concurso 7182: confira o resultado sorteado nesta quarta (9)",
-   "resumo": "O prêmio estimado era de R$ 7 milhões The post Quina hoje, concurso 7182: confira o resultado sorteado nesta quarta (9) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7182-confira-o-resultado-sorteado-nesta-quarta-9/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:04:52-03:00"
-  },
-  {
-   "titulo": "Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão",
-   "resumo": "Um turista residente no Brasil pagará R$ 64 por sete dias de hospedagem The post Taxa de turismo no Rio: Câmara aprova proposta em primeira discussão appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/brasil/taxa-de-turismo-no-rio-camara-aprova-proposta-em-primeira-discussao/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T21:04:45-03:00"
-  },
-  {
-   "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-   "resumo": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o calendário diante da inflação...",
-   "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T20:29:28-03:00"
-  },
-  {
-   "titulo": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
-   "resumo": "O CIO da XP destacou o momento de juros altos e a importância de ter ao menos 15% no exterior; Monte Bravo reforçou a importância de construir posição em IPCA+ The post Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir...",
-   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-09T20:21:00-03:00"
-  },
-  {
-   "titulo": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "resumo": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T20:05:10-03:00"
-  },
-  {
-   "titulo": "Selic a 12,50% em 2027: BV prevê retomada dos cortes, mas alerta para risco de recessão",
-   "resumo": "A espera dos investidores pela retomada do ciclo de cortes da taxa Selic deve se estender até meados de 2027. Essa é a avaliação de Carlos Lopes, economista do Banco BV, que projeta a taxa básica de juros em 12,50% ao final do próximo ano. Em participação no...",
-   "link": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:59:40-03:00"
-  },
-  {
-   "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-   "resumo": "Com a decisão do Comitê de Política Monetária (Copom) de manter Selic em 13,75% ao ano, já assimilada pelos mercados, os investidores tentam antecipar como o Ibovespa deve se comportar no pregão desta quinta-feira (10). Lá fora, o índice EWZ — fundo que...",
-   "link": "https://www.moneytimes.com.br/selic-a-1375-como-o-ibovespa-os-juros-futuros-e-o-dolar-devem-reagir-ao-copom-lils-2/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:57:34-03:00"
-  },
-  {
-   "titulo": "Comunicado do Copom afasta qualquer chance de cortes nos juros no início de 2027, dizem economistas",
-   "resumo": "“Manter a Selic era o esperado. O que importa é o recado, e ele foi duro”, diz Ricardo Trevisan, CEO da Gravus Capital. Nesta quarta-feira (9), o Comitê de Política Monetária (Copom) do Banco Central deciciu por manter a taxa Selic em 13,75%, nesta que foi a...",
-   "link": "https://www.moneytimes.com.br/comunicado-do-copom-afasta-qualquer-chance-de-cortes-nos-juros-no-inicio-de-2027-dizem-economistas-mlim/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:47:37-03:00"
-  },
-  {
-   "titulo": "Senado aprova relatório que fixa alíquota de 10,5% para CBS, o imposto sobre consumo",
-   "resumo": "O plenário do Senado aprovou nesta quarta-feira (9) o relatório do senador Eduardo Braga que fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS), que substituirá outros impostos no âmbito da reforma tributária, em 10,5% para 2027,...",
-   "link": "https://www.moneytimes.com.br/senado-aprova-relatorio-que-fixa-aliquota-de-105-para-cbs-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:45:06-03:00"
-  },
-  {
-   "titulo": "Nvidia envia formulário à SEC após uma semana de atraso, reduz salário de Huang e ações sobem no after hours",
-   "resumo": "A Nvidia conseguiu protocolar um aguardado relatório financeiro, enquanto anunciou a redução do salário de seu CEO, Jensen Huang, em meio aos desdobramentos dos casos extraconjugais do executivo, incluindo um envolvimento com uma suposta espiã ligada à China....",
-   "link": "https://www.moneytimes.com.br/nvidia-envia-formulario-q-10-a-sec-apos-uma-semana-de-atraso-e-reduz-salario-de-huang-ccgg/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:39:31-03:00"
-  },
-  {
-   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
-   "resumo": "O iShares MSCI Brazil (EWZ), que é um fundo de índice (ETF, na sigla em inglês) negociado na Bolsa de Nova York (NYSE) que replica o desempenho do mercado acionário brasileiro — e que também opera influenciado por fatores externos –, opera com leve queda de...",
-   "link": "https://www.moneytimes.com.br/como-o-ibovespa-vai-reagir-ewz-tem-reacao-timida-a-manutencao-da-selic/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-09T19:33:33-03:00"
-  },
-  {
-   "titulo": "Rockstar não tem pressa para GTA 6 Online e pode lançar modo no fim de 2027",
-   "resumo": "Rockstar não tem pressa para GTA 6 Online e pode lançar modo no fim de 2027 Múltiplas fontes afirmaram ao Kotaku que o modo online de GTA 6 está em desenvolvimento e não deve chegar no primeiro semestre de 2027 . A informação parte de uma reportagem do site...",
-   "link": "https://canaltech.com.br/games/rockstar-nao-tem-pressa-para-gta-6-online-e-pode-lancar-modo-no-fim-de-2027/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T18:20:01-03:00"
-  },
-  {
-   "titulo": "Intel revela falha no Hyper-Threading de CPUs Core de 12ª a 14ª geração; entenda",
-   "resumo": "Intel revela falha no Hyper-Threading de CPUs Core de 12ª a 14ª geração; entenda As gerações mais recentes de processadores da Intel não contam com a tecnologia Hyper-Threading , mas as últimas que oferecem o recurso não estão funcionando direito. A própria...",
-   "link": "https://canaltech.com.br/hardware/intel-revela-falha-no-hyper-threading-de-cpus-core-de-12-a-14-geracao-entenda/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T18:06:00-03:00"
-  },
-  {
-   "titulo": "ChatGPT testa anúncios com chatbots de marcas no Brasil",
-   "resumo": "ChatGPT testa anúncios com chatbots de marcas no Brasil A OpenAI iniciou, nesta segunda-feira (7), os testes de um novo formato de publicidade no ChatGPT no Brasil que permite aos usuários conversar com agentes de inteligência artificial (IA) de empresas para...",
-   "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T18:01:00-03:00"
-  },
-  {
-   "titulo": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "resumo": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T17:57:15-03:00"
-  },
-  {
-   "titulo": "TV 4K TCL QLED 65″ ganha 39% de desconto antes das festas de fim de ano",
-   "resumo": "TV TCL P7L entrega resolução 4K com Dolby Vision e HDR10+ e áudio Dolby Atmos. Televisão tem boa relação custo-benefício e promessa de entrega antes do Natal pelo Magalu TV 4K TCL QLED 65″ ganha 39% de desconto antes das festas de fim de ano",
-   "link": "https://tecnoblog.net/achados/tv-4k-tcl-qled-65-ganha-39-de-desconto-antes-das-festas-de-fim-de-ano/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T17:27:33-03:00"
-  },
-  {
-   "titulo": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "resumo": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T17:11:08-03:00"
-  },
-  {
-   "titulo": "Fiat \"derrete\" preços da Titano em dezembro; veja condições",
-   "resumo": "Fiat \"derrete\" preços da Titano em dezembro; veja condições A Fiat lançou a Titano no Brasil para tentar fazer frente às principais rivais, mas, até o momento, não conseguiu. Para mudar isso, a marca radicalizou e derreteu os preços da picape média na venda...",
-   "link": "https://canaltech.com.br/carros/fiat-derrete-precos-da-titano-em-dezembro-veja-condicoes/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T17:03:00-03:00"
-  },
-  {
-   "titulo": "Nova série de Fallout ganha 1º trailer e data de estreia no Prime Video",
-   "resumo": "Nova série de Fallout ganha 1º trailer e data de estreia no Prime Video O Prime Video divulgou o primeiro trailer de Fallout Shelter: O Experimento , o aguardado reality show inspirado no universo de Fallout . A produção foi criada em parceria com a Bethesda...",
-   "link": "https://canaltech.com.br/entretenimento/nova-serie-de-fallout-ganha-1-trailer-e-data-de-estreia-no-prime-video/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T17:02:00-03:00"
-  },
-  {
-   "titulo": "Fim de uma era no YouTube: plataforma de clipes Vevo vai fechar em 2027",
-   "resumo": "Fim de uma era no YouTube: plataforma de clipes Vevo vai fechar em 2027 Responsável por trazer muitos clipes musicais na década passada, a plataforma Vevo vai encerrar as atividades no começo de 2027 . Os vídeos ainda seguirão disponíveis no YouTube mesmo...",
-   "link": "https://canaltech.com.br/apps/fim-de-uma-era-no-youtube-plataforma-de-clipes-vevo-vai-fechar-em-2027/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T17:02:00-03:00"
-  },
-  {
-   "titulo": "Nintendo Switch 2 com EA FC 27 tem oferta em até 12x sem juros para o Natal",
-   "resumo": "Nintendo Switch 2 suporta Ray Tracing e DLSS, tem tela de 120 Hz e aparece como opção de presente interessante nesta promoção da Amazon Nintendo Switch 2 com EA FC 27 tem oferta em até 12x sem juros para o Natal",
-   "link": "https://tecnoblog.net/achados/nintendo-switch-2-com-ea-fc-27-tem-oferta-em-ate-12x-sem-juros-para-o-natal/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T16:47:45-03:00"
-  },
-  {
-   "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
-   "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
-   "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T16:14:05-03:00"
-  },
-  {
-   "titulo": "Liquida de Natal: iPhone Air (512 GB) cai 51% no menor preço registrado",
-   "resumo": "O iPhone Air com tela de 120 Hz e câmeras que filmam em 4K tem desconto gigantesco com pagamento via Pix no Mercado Livre Liquida de Natal: iPhone Air (512 GB) cai 51% no menor preço registrado",
-   "link": "https://tecnoblog.net/achados/liquida-de-natal-iphone-air-512-gb-cai-51-no-menor-preco-registrado/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T16:07:22-03:00"
-  },
-  {
-   "titulo": "Microsoft desiste de migração forçada para o Novo Outlook em 2027",
-   "resumo": "Microsoft cancelou ativação automática do Novo Outlook prevista para março de 2027. Com isso, Outlook Clássico resiste. Microsoft desiste de migração forçada para o Novo Outlook em 2027",
-   "link": "https://tecnoblog.net/noticias/microsoft-desiste-de-migracao-forcada-para-o-novo-outlook-em-2027/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T15:30:50-03:00"
+   "titulo": "Managed Certificates with Spring Vault",
+   "resumo": "This is the second part of our two-part series on managed secrets and managed certificates, a topic that looked rather innocent when we started writing. This part covers managed certificates and how they lower overall complexity, putting complex-sounding...",
+   "link": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+   "fonte": "Spring Blog",
+   "categoria": "dev",
+   "data": "2026-12-09T21:00:00-03:00"
   },
   {
    "titulo": "Creative coding from algoraves to quantum computing",
@@ -314,148 +450,12 @@
    "data": "2026-12-09T15:29:37-03:00"
   },
   {
-   "titulo": "Como criar figurinhas com som no WhatsApp",
-   "resumo": "O editor nativo de figurinhas do WhatsApp permite criar stickers com áudio diretamente pelo celular Como criar figurinhas com som no WhatsApp",
-   "link": "https://tecnoblog.net/responde/como-criar-figurinhas-com-som-no-whatsapp/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T15:10:27-03:00"
-  },
-  {
-   "titulo": "Samsung tira sarro do iPhone Duo em novo comercial",
-   "resumo": "Vídeo simula uma falha na tela do celular da Apple e destaca a resistência do Galaxy Z Fold 8. Samsung tira sarro do iPhone Duo em novo comercial",
-   "link": "https://tecnoblog.net/noticias/samsung-tira-sarro-de-tela-rachada-do-iphone-duo-em-novo-comercial/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T15:08:48-03:00"
-  },
-  {
-   "titulo": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "resumo": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker...",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T14:28:54-03:00"
-  },
-  {
    "titulo": "12 years of the GitHub Security Bug Bounty program",
    "resumo": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug...",
    "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
    "fonte": "GitHub Blog",
    "categoria": "dev",
    "data": "2026-12-09T14:01:50-03:00"
-  },
-  {
-   "titulo": "Preço de chips de memória cai pela primeira vez em quase dois anos",
-   "resumo": "Memória NAND usada em cartões de memória e SSDs recuou cerca de 8% em novembro. Nos contratos de memória RAM para PCs, os preços ainda subiram. Preço de chips de memória cai pela primeira vez em quase dois anos",
-   "link": "https://tecnoblog.net/noticias/preco-de-chips-de-memoria-cai-pela-primeira-vez-em-quase-dois-anos/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-09T14:01:10-03:00"
-  },
-  {
-   "titulo": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "resumo": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations....",
-   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T12:52:58-03:00"
-  },
-  {
-   "titulo": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "resumo": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security...",
-   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T12:01:11-03:00"
-  },
-  {
-   "titulo": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "resumo": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed...",
-   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T11:54:01-03:00"
-  },
-  {
-   "titulo": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "resumo": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and...",
-   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T11:27:04-03:00"
-  },
-  {
-   "titulo": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "resumo": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The...",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T09:40:00-03:00"
-  },
-  {
-   "titulo": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "resumo": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-09T08:56:28-03:00"
-  },
-  {
-   "titulo": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "resumo": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and...",
-   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T08:30:00-03:00"
-  },
-  {
-   "titulo": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "resumo": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of...",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T08:26:24-03:00"
-  },
-  {
-   "titulo": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "resumo": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator...",
-   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T08:07:42-03:00"
-  },
-  {
-   "titulo": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "resumo": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an...",
-   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-09T04:04:21-03:00"
-  },
-  {
-   "titulo": "Spring Tools 5.5.0 released",
-   "resumo": "On behalf of the team and everyone who has contributed, I am pleased to announce the 5.5.0 release of the Spring Tools for Visual Studio Code, Claude Code, Cursor, Eclipse, and Theia. Hightlights Logical Structure View Improvements: The Logical Structure view...",
-   "link": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
-   "fonte": "Spring Blog",
-   "categoria": "dev",
-   "data": "2026-12-08T21:00:00-03:00"
-  },
-  {
-   "titulo": "Inside ModelGraphAgent: your agent as a graph",
-   "resumo": "In the announcement , we showed a ModelGraphAgent : a research agent made of a tool-calling loop, a compliance guardrail and a human approval step. We promised a closer look at how it works. This post opens the hood. We start with why a graph is a good...",
-   "link": "https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent",
-   "fonte": "Spring Blog",
-   "categoria": "dev",
-   "data": "2026-12-08T21:00:00-03:00"
-  },
-  {
-   "titulo": "Secure your repository in two minutes with gh secure",
-   "resumo": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
-   "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-   "fonte": "GitHub Blog",
-   "categoria": "dev",
-   "data": "2026-12-08T17:06:26-03:00"
   }
  ],
  "fontes_com_erro": []
