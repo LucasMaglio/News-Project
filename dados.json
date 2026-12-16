@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T02:47:42.647535-03:00",
+ "gerado_em": "2026-12-16T17:55:58.793912-03:00",
  "janela_horas": 48,
  "total": 56,
  "por_categoria": {
@@ -10,372 +10,436 @@
  },
  "itens": [
   {
-   "titulo": "A doctor booking app for a small town in Bihar: what actually mattered",
-   "resumo": "Forbesganj is a small town in Bihar. Booking a doctor there used to mean travelling to the clinic, standing in line, and hoping your turn came before the doctor left. We built Doctor Help, an Android app for exactly this town. What the app does Patients book...",
-   "link": "https://dev.to/techfieldsolution/a-doctor-booking-app-for-a-small-town-in-bihar-what-actually-mattered-34hf",
+   "titulo": "Give your AI agent its own email address in one API call (MCP + webhook)",
+   "resumo": "Disclosure: we built TellMyAI, the service used in this guide. If your agent needs to read quotes, invoices or contracts, giving it OAuth access to your Gmail or Outlook gives it access to everything in that mailbox. Another pattern is to give the agent its...",
+   "link": "https://dev.to/tellmyai/give-your-ai-agent-its-own-email-address-in-one-api-call-mcp-webhook-2nl6",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T02:30:00-03:00"
+   "data": "2026-12-16T17:52:19-03:00"
   },
   {
-   "titulo": "AI Just Gave Blind Users a New Pair of Eyes. The Price Is the Problem",
-   "resumo": "Imagine you cannot see the expiry date on a medicine bottle. You cannot read the menu in a restaurant. You cannot tell which bus just stopped in front of you, or whether the person smiling at you is a friend or a stranger. Now imagine you point your phone at...",
-   "link": "https://dev.to/faraz_farhan_83ed23a154a2/ai-just-gave-blind-users-a-new-pair-of-eyes-the-price-is-the-problem-11oe",
+   "titulo": "Rancher-managed K3s and RKE2 nodes near the documented minimum: about four fifths of the memory gone before my workloads (lab numbers)",
+   "resumo": "I built two single-node clusters for a K3s versus RKE2 comparison: same Kubernetes patch (v1.36.4), same OS (openSUSE Leap 16.0), both provisioned and managed by Rancher v2.15.2 (biased, I work at SUSE). Each node sat near its distribution's documented...",
+   "link": "https://dev.to/vestival/rancher-managed-k3s-and-rke2-nodes-near-the-documented-minimum-about-four-fifths-of-the-memory-1mhb",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T02:00:00-03:00"
+   "data": "2026-12-16T17:51:36-03:00"
   },
   {
-   "titulo": "Why Your Website Images Are Still Too Large: A Practical Guide to Compression and Resizing",
-   "resumo": "You finish building a website. The layout looks good. The JavaScript works. The CSS is clean. But when you open the page on a mobile connection, the main image takes noticeably longer to load. You inspect the image and discover: Filename: homepage-banner.png...",
-   "link": "https://dev.to/toolzenhub/why-your-website-images-are-still-too-large-a-practical-guide-to-compression-and-resizing-9e9",
+   "titulo": "Securing LLM Workflows: An Intent Guard Against Off-Topic, Malicious and SQL-Injection Inputs",
+   "resumo": "In the previous post , I built an assistant that turns plain-language questions into SQL. The moment it worked, a new question came up: What happens when someone types something we didn't plan for? Not just \"what's the weather tomorrow?\" but also: Ignore all...",
+   "link": "https://dev.to/omaranajar/securing-llm-workflows-an-intent-guard-against-off-topic-malicious-and-sql-injection-inputs-5cf3",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
+   "data": "2026-12-16T17:51:07-03:00"
   },
   {
-   "titulo": "Azure SQL Failover Groups vs Active Geo-Replication: Disaster Recovery Compared",
-   "resumo": "Originally published at SQL & Cloud Lab . This post was drafted with AI assistance. Azure SQL Database already keeps your database highly available inside a region. But what if a whole region has an outage? For cross-region disaster recovery, Azure offers two...",
-   "link": "https://dev.to/lingamsuyambu/azure-sql-failover-groups-vs-active-geo-replication-disaster-recovery-compared-42gc",
+   "titulo": "Client-Side Canvas Pre-Flight Checks & 720p Vertical Video Benchmarks on PetAIVideo",
+   "resumo": "When shipping an image-to-video web app like PetAIVideo , most wasted preview jobs and user frustration happen before a photo ever reaches the backend: blurry low-resolution uploads, subject eyes hidden behind dark shadows, or aspect-ratio surprises when...",
+   "link": "https://dev.to/kai_tools/client-side-canvas-pre-flight-checks-720p-vertical-video-benchmarks-on-petaivideo-1j86",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
+   "data": "2026-12-16T17:50:49-03:00"
   },
   {
-   "titulo": "Instant App Restore in Under 2 Seconds — By Downloading Receipts Lazily",
-   "resumo": "When setting up an app on a new phone, users expect instant gratification: Tap \"Restore from Google Drive\". Enter backup passphrase. See transactions, balances, and accounts immediately. If the app forces the user to sit through a progress bar waiting for...",
-   "link": "https://dev.to/devanshu_patil/instant-app-restore-in-under-2-seconds-by-downloading-receipts-lazily-1edc",
+   "titulo": "Why Kubernetes & Docker Convert YAML to JSON (And How to Catch 'Norway Problem' Bugs Locally)",
+   "resumo": "Developers write infrastructure in YAML because it supports comments and avoids bracket noise, yet Kubernetes, Docker, and cloud REST APIs execute in JSON under the hood. When you run kubectl apply -f deployment.yaml , kubectl converts your YAML into JSON...",
+   "link": "https://dev.to/kitwharf/why-kubernetes-docker-convert-yaml-to-json-and-how-to-catch-norway-problem-bugs-locally-3j09",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
+   "data": "2026-12-16T17:50:06-03:00"
   },
   {
-   "titulo": "Canonical Tag",
-   "resumo": "This week Google Search Console sent me an email that looks like an error: Alternate page with proper canonical tag If you run a blog, your first reaction is probably the same as mine was: something is broken, and I need to fix it today. Most of the time,...",
-   "link": "https://dev.to/salauddinahmed/canonical-tag-o6c",
+   "titulo": "Keeping Answers Unique: How I Dedupe Quiz Questions Across Rounds and Weeks",
+   "resumo": "A pub quiz host can forgive a tricky question, but a repeated answer is harder to hide. If \"Canberra\" comes up in round one and again in the geography round after the break, someone will notice, and the teams who wrote it the first time will feel the night...",
+   "link": "https://dev.to/jay_pubquizlab/keeping-answers-unique-how-i-dedupe-quiz-questions-across-rounds-and-weeks-1e2g",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
+   "data": "2026-12-16T17:49:40-03:00"
   },
   {
-   "titulo": "How I stopped a Unity WebGL game crashing on iOS Safari",
-   "resumo": "Dragon City is a Unity 2022.3 game portal that ships as a WebGL build inside a Progressive Web App. On desktop browsers and Android it ran well. On iOS Safari it crashed every so often with out-of-memory errors, which on a phone just looks like the page...",
-   "link": "https://dev.to/whitecubestudios/how-i-stopped-a-unity-webgl-game-crashing-on-ios-safari-20l2",
+   "titulo": "How to Generate UUIDs Online for Free (And When to Use Them)",
+   "resumo": "A UUID, or Universally Unique Identifier, is a long ID made from letters, numbers, and hyphens. A common example has 36 characters. Developers use UUIDs when they need an ID that is very unlikely to repeat, even when many systems create IDs at the same time....",
+   "link": "https://dev.to/azlaan_malik_99dc83e79ac8/how-to-generate-uuids-online-for-free-and-when-to-use-them-4khc",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
+   "data": "2026-12-16T17:49:36-03:00"
   },
   {
-   "titulo": "FL Studio's project-file code execution flaw: what is known, what is not, and how to check your machines",
-   "resumo": "Image-Line has fixed a code execution flaw that affects every FL Studio release from FruityLoops 2.7 through 2026.1. The vendor's advisory says that opening a crafted .flp project or .zip project archive containing an affected plugin or component could run...",
-   "link": "https://dev.to/loginsoft/fl-studios-project-file-code-execution-flaw-what-is-known-what-is-not-and-how-to-check-your-3h53",
-   "fonte": "dev.to",
-   "categoria": "dev",
-   "data": "2026-12-16T01:30:00-03:00"
-  },
-  {
-   "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
-   "resumo": "Usuários repercutem nova capacidade do modelo da OpenAI na internet. Versão foi anunciada no último dia 11 de dezembro. Astra consegue identificar a escrita apenas pelo movimento da sua mão",
-   "link": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+   "titulo": "Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
+   "resumo": "Dreame diz ter vendido 40 mil produtos em 2026, e Roborock tem ticket médio de R$ 3 mil. Marcas preparam novidades, mas os modelos mais completos ainda custam caro. Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
+   "link": "https://tecnoblog.net/noticias/gigantes-chinesas-apostam-no-brasil-para-crescer-em-robo-aspirador/",
    "fonte": "Tecnoblog",
    "categoria": "tecnologia",
-   "data": "2026-12-15T23:28:57-03:00"
+   "data": "2026-12-16T17:48:59-03:00"
   },
   {
-   "titulo": "We call upon Congress to protect open source and open-weight A.I.",
-   "resumo": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 591 # Comments: 232",
-   "link": "https://openintelligence.foundation/protect-open-models/",
-   "fonte": "Hacker News",
+   "titulo": "Everyone's Building Tools, But Nobody's Sharing Them",
+   "resumo": "I've noticed something strange lately. In my team, we've probably got 10 or so different internal tools floating around - all vibecoded, all solving some repetitive workflow problem. But nobody really uses anyone else's. Every demo ends the same way: \"here's...",
+   "link": "https://dev.to/richard_smith_154156d471ef/everyones-building-tools-but-nobodys-sharing-them-38ak",
+   "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-15T21:36:57-03:00"
+   "data": "2026-12-16T17:48:26-03:00"
   },
   {
-   "titulo": "Paolla Oliveira estrela suspense sensual na Netflix em janeiro; conheça",
-   "resumo": "Paolla Oliveira estrela suspense sensual na Netflix em janeiro; conheça Se você gosta de suspense, precisa ficar de olho na Netflix em janeiro: o filme A Estranha na Cama , o novo thriller erótico da plataforma com Paolla Oliveira, chega ao streaming já no...",
-   "link": "https://canaltech.com.br/entretenimento/paolla-oliveira-estrela-suspense-sensual-na-netflix-em-janeiro-conheca/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T21:34:00-03:00"
-  },
-  {
-   "titulo": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "resumo": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 419 # Comments: 88",
-   "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-15T21:26:59-03:00"
-  },
-  {
-   "titulo": "Dia de Sorte: confira o resultado do concurso 1373 sorteado nesta terça-feira (15)",
-   "resumo": "O prêmio estimado para este concurso era de R$ 1,4 milhão The post Dia de Sorte: confira o resultado do concurso 1373 sorteado nesta terça-feira (15) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1373-sorteado-nesta-terca-feira-15/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T21:23:27-03:00"
-  },
-  {
-   "titulo": "Quina hoje, concurso 7187: Confira o resultado sorteado nesta terça (15)",
-   "resumo": "O prêmio estimado para este concurso era de mais de R$ 16 milhões The post Quina hoje, concurso 7187: Confira o resultado sorteado nesta terça (15) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7187-confira-o-resultado-sorteado-nesta-terca-15/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T21:17:13-03:00"
-  },
-  {
-   "titulo": "Lotofácil hoje, concurso 3855: confira o resultado sorteado nesta terça-feira (15)",
-   "resumo": "O prêmio estimado para este concurso era de R$ 2 milhões The post Lotofácil hoje, concurso 3855: confira o resultado sorteado nesta terça-feira (15) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3855-confira-o-resultado-sorteado-nesta-terca-feira-15/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T21:12:36-03:00"
-  },
-  {
-   "titulo": "Mega-Sena hoje, concurso 3099: Confira o resultado sorteado nesta terça-feira (15)",
-   "resumo": "O prêmio deste concurso era estimado em R$ 15,3 milhões The post Mega-Sena hoje, concurso 3099: Confira o resultado sorteado nesta terça-feira (15) appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3099-confira-o-resultado-sorteado-nesta-terca-feira-15/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T21:07:24-03:00"
-  },
-  {
-   "titulo": "Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China",
-   "resumo": "Trump também tratou das relações com o presidente da Rússia, Vladimir Putin, dizendo que elas eram \"positivas\" The post Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mundo/salvaguardas-para-ia-podem-ser-um-tema-chave-nas-discussoes-com-xi-da-china/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T20:54:16-03:00"
-  },
-  {
-   "titulo": "WEG redefine grupo de controle com saída de familiares de fundadores",
-   "resumo": "Familiares são titulares de 14,1% do capital da fabricante de motores elétricos, ao passo que a ​WPA Participações e Serviços detém 50,1% The post WEG redefine grupo de controle com saída de familiares de fundadores appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/business/weg-redefine-grupo-de-controle-com-saida-de-familiares-de-fundadores/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T20:51:23-03:00"
-  },
-  {
-   "titulo": "Windows dá adeus a BIOS dos anos 1980",
-   "resumo": "Mudança começa a ser testada em janeiro de 2027 e não afeta instalações atuais. Windows dá adeus a BIOS dos anos 1980",
-   "link": "https://tecnoblog.net/noticias/windows-da-adeus-a-bios-dos-anos-1980/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T20:22:47-03:00"
-  },
-  {
-   "titulo": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar",
-   "resumo": "Engenheiro usa agente de IA para fazer faculdade inteira e ganha diploma sem estudar O engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência...",
-   "link": "https://canaltech.com.br/inteligencia-artificial/engenheiro-usa-agente-de-ia-para-fazer-faculdade-inteira-e-ganha-diploma-sem-estudar/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T20:02:00-03:00"
-  },
-  {
-   "titulo": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada",
-   "resumo": "Crítica Vingadores: Doutor Destino | Uma tragédia anunciada Você sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? Vingadores: Doutor Destino , desde o início, se propõe a ser do mesmo...",
-   "link": "https://canaltech.com.br/entretenimento/critica-vingadores-doutor-destino-uma-tragedia-anunciada/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T20:00:00-03:00"
-  },
-  {
-   "titulo": "Americanas (AMER3) faz acordo com a Receita Federal sobre dívida de R$ 7,5 bilhões",
-   "resumo": "A Americanas (AMER3) anunciou nesta terça-feira (15) acordo com a Receita Federal para reduzir de maneira significativa os desembolsos de caixa para pagar uma dívida tributária de R$7,5 bilhões. A companhia vai desembolsar ao longo de 10 anos cerca de R$1,2...",
-   "link": "https://www.moneytimes.com.br/americanas-amer3-faz-acordo-com-a-receita-federal-sobre-divida-de-r-75-bilhoes/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T19:50:28-03:00"
-  },
-  {
-   "titulo": "WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito",
-   "resumo": "O pagamento dos JCP será realizado até o dia 10 de março de 2027 The post WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/weg-wege3-aprova-proventos-no-valor-de-r-367-mi-veja-quem-tem-direito/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T19:27:26-03:00"
-  },
-  {
-   "titulo": "Gol confirma acesso não autorizado a dados de passageiros e alerta para golpes com cobranças falsas",
-   "resumo": "A Gol confirmou ter identificado um acesso não autorizado a um de seus ambientes tecnológicos em 10 de dezembro. O incidente expôs dados pessoais de passageiros com bilhetes ativos para voos futuros e acendeu um alerta para tentativas de golpes envolvendo...",
-   "link": "https://www.moneytimes.com.br/gol-confirma-acesso-nao-autorizado-a-dados-de-passageiros-e-alerta-para-golpes-com-cobrancas-falsas/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T19:22:39-03:00"
-  },
-  {
-   "titulo": "Gemini Decision 2",
-   "resumo": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 318 # Comments: 93",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-15T19:07:20-03:00"
-  },
-  {
-   "titulo": "G20: Brasil foi único dos 37 participantes que não assinou “Declaração do Doral”",
-   "resumo": "Novo texto retirar a menção ao trabalho das outras presidências do G20 e enaltece somente o trabalho feito pelo governo americano The post G20: Brasil foi único dos 37 participantes que não assinou “Declaração do Doral” appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mundo/g20-brasil-foi-unico-dos-37-participantes-que-nao-assinou-declaracao-do-doral/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-15T19:00:14-03:00"
-  },
-  {
-   "titulo": "AI was cheap until we couldn't work without it",
-   "resumo": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 153 # Comments: 195",
-   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-15T18:57:34-03:00"
-  },
-  {
-   "titulo": "WEG (WEGE3) anuncia pagamento de R$ 367,5 milhões em JCP; veja quem tem direito",
-   "resumo": "A WEG (WEGE3) anunciou nesta terça-feira (15) a distribuição de R$ 367,45 milhões em juros sobre capital próprio (JCP), conforme comunicado divulgado ao mercado. O montante corresponde a R$ 0,087575758 por ação, antes da incidência do imposto de renda. Terão...",
-   "link": "https://www.moneytimes.com.br/weg-wege3-anuncia-pagamento-de-r-3675-milhoes-em-jcp-veja-quem-tem-direito/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T18:53:33-03:00"
-  },
-  {
-   "titulo": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
-   "resumo": "Em mais um pregão negativo, o Ibovespa (IBOV) foi pressionado pela expectativa de política monetária ainda restritiva no início de 2027 e por Wall Street. Nesta terça-feira (15), o principal índice da bolsa brasileira terminou as negociações com queda de...",
-   "link": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T18:53:13-03:00"
-  },
-  {
-   "titulo": "Melhor ar-condicionado 12.000 BTUs: 8 modelos para comprar em 2026",
-   "resumo": "Guia de compras com os modelos de ar-condicionado Split Inverter mais indicados do mercado brasileiro, avaliando eficiência energética, conectividade, construção e custo-benefício Melhor ar-condicionado 12.000 BTUs: 8 modelos para comprar em 2026",
-   "link": "https://tecnoblog.net/guias/melhor-ar-condicionado-12000-btus/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:43:00-03:00"
-  },
-  {
-   "titulo": "Depois da RTX 3060, crise de chips pode trazer de volta a RTX 3070 Ti",
-   "resumo": "Depois da RTX 3060, crise de chips pode trazer de volta a RTX 3070 Ti A atual crise de hardware tem impedido não só os compradores de adquirirem componentes a preços justos, como também tem limitado a produção de novas gerações. Essa situação tem exigido...",
-   "link": "https://canaltech.com.br/hardware/depois-da-rtx-3060-crise-de-chips-pode-trazer-de-volta-a-rtx-3070-ti/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:34:00-03:00"
-  },
-  {
-   "titulo": "Conhecida como a ‘renda fixa da bolsa’, Allos (ALOS3) vai depositar mais R$ 438 milhões em dividendos; veja quem tem direito",
-   "resumo": "A Allos (ALOS3), conhecida entre os investidores como uma espécie de “renda fixa da bolsa” pela recorrência dos dividendos, aprovou nesta terça-feira (15) a distribuição de mais R$ 438 milhões em proventos aos acionistas. Segundo a ata da reunião do conselho...",
-   "link": "https://www.moneytimes.com.br/conhecida-como-a-renda-fixa-da-bolsa-allos-alos3-vai-depositar-mais-r-438-milhoes-em-dividendos-veja-quem-tem-direito/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T18:32:19-03:00"
-  },
-  {
-   "titulo": "YouTube permite trocar ícone do app por versões retrô no Android e no iPhone",
-   "resumo": "YouTube permite trocar ícone do app por versões retrô no Android e no iPhone O YouTube começou a liberar uma opção de personalização que permite trocar o ícone do aplicativo por versões clássicas e retrô em celulares Android e iPhone (iOS). A atualização é...",
-   "link": "https://canaltech.com.br/apps/youtube-permite-trocar-icone-do-app-por-versoes-retro-no-android-e-no-iphone/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:30:00-03:00"
-  },
-  {
-   "titulo": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
-   "resumo": "No vermelho. Foi assim que os índices de Wall Street encerraram as negociações nesta terça-feira (15) após dados de inflação reforçarem a aposta de novas altas nos juros pelo Federal Reserve (Fed, o Banco Central dos Estados Unidos). Nvidia (NVDA) também...",
-   "link": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-queda-com-fed-no-radar-nvidia-nvda-renova-minima-do-ano/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-15T18:29:13-03:00"
-  },
-  {
-   "titulo": "Motorola Edge 70 Pro (256 GB) fica abaixo de R$ 3 mil com cupom no Magalu",
-   "resumo": "Celular premium da Motorola está com 34% de desconto no Pix em oferta no Magazine Luiza. Edge 70 Pro traz tela AMOLED de 144 Hz, câmeras de 50 MP e bateria de 6.500 mAh Motorola Edge 70 Pro (256 GB) fica abaixo de R$ 3 mil com cupom no Magalu",
-   "link": "https://tecnoblog.net/achados/motorola-edge-70-pro-256-gb-fica-abaixo-de-r-3-mil-com-cupom-no-magalu/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:24:04-03:00"
-  },
-  {
-   "titulo": "Gol sofre ataque cibernético; hacker acessou CPF de clientes",
-   "resumo": "Companhia aérea diz que o acesso, identificado em 10 de dezembro, atingiu também dados de reserva e de contato, mas não senhas nem cartões de crédito. Gol sofre ataque cibernético; hacker acessou CPF de clientes",
-   "link": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:13:10-03:00"
-  },
-  {
-   "titulo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra?",
-   "resumo": "Por que a SpaceX decidiu destruir mil satélites Starlink na atmosfera da Terra? A SpaceX está se preparando para tirar cerca de mil satélites Starlink da órbita da Terra . A decisão foi tomada como uma forma de ajudar a manter a segurança e sustentabilidade...",
-   "link": "https://canaltech.com.br/ciencia-e-espaco/por-que-a-spacex-decidiu-destruir-mil-satelites-starlink-na-atmosfera-da-terra/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T18:00:00-03:00"
-  },
-  {
-   "titulo": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "resumo": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "titulo": "Resy dining reservation service taken offline after security incident",
+   "resumo": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
-   "data": "2026-12-15T17:53:52-03:00"
+   "data": "2026-12-16T17:46:03-03:00"
   },
   {
-   "titulo": "Motorola Signature (256 GB) tem menor preço que já vimos com cupom",
-   "resumo": "Topo de linha da Motorola com tela AMOLED de 165 Hz, câmeras de 50 MP e chip Snapdragon 8 Gen 5 está com 30% de desconto no Magazine Luiza Motorola Signature (256 GB) tem menor preço que já vimos com cupom",
-   "link": "https://tecnoblog.net/achados/motorola-signature-256-gb-tem-menor-preco-que-ja-vimos-com-cupom/",
-   "fonte": "Tecnoblog",
-   "categoria": "tecnologia",
-   "data": "2026-12-15T17:34:39-03:00"
-  },
-  {
-   "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "resumo": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "titulo": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "resumo": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
-   "data": "2026-12-15T17:00:03-03:00"
+   "data": "2026-12-16T17:42:34-03:00"
   },
   {
-   "titulo": "HBO Max sofre alta de preços de até 23,4%",
-   "resumo": "Reajuste de até R$ 11 ao mês já vale para novas assinaturas. Clientes atuais terão preços atualizados em janeiro de 2027. HBO Max sofre alta de preços de até 23,4%",
-   "link": "https://tecnoblog.net/noticias/hbo-max-aumenta-precos-em-ate-234-no-brasil/",
+   "titulo": "Petróleo fecha em alta em meio a tensões no Oriente Médio",
+   "resumo": "Os contratos futuros do petróleo fecharam em alta nesta quarta-feira (16), acelerando os ganhos ao longo da tarde. O avanço da commodity ocorreu em meio à continuidade das tensões no Oriente Médio, apesar das expectativas de maior oferta para 2027. Negociado...",
+   "link": "https://www.moneytimes.com.br/petroleo-fecha-em-alta-em-meio-a-tensoes-no-oriente-medio-davs/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:35:29-03:00"
+  },
+  {
+   "titulo": "Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA",
+   "resumo": "O dólar à vista encerrou a sessão desta segunda-feira (14) em alta de 0,09%, cotado a R$ 5,7774, acompanhando a valorização da moeda norte-americana no exterior. A divisa chegou a inverter o sinal ao longo do pregão, oscilando entre avanços e recuos, em um...",
+   "link": "https://www.moneytimes.com.br/dolar-fecha-em-leve-alta-de-009-com-avanco-global-da-moeda-e-expectativa-de-aperto-monetario-nos-eua-davs/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:20:33-03:00"
+  },
+  {
+   "titulo": "Anvisa suspende importação de insumos de GLP-1 para farmácias de manipulação",
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu nesta quarta-feira, por 270 dias, a importação de insumos farmacêuticos ativos destinados a farmácias de manipulação que produzem canetas emagrecedoras à base de GLP-1. A medida tem caráter...",
+   "link": "https://www.moneytimes.com.br/anvisa-suspende-importacao-de-insumos-de-glp-1-para-farmacias-de-manipulacao/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:15:18-03:00"
+  },
+  {
+   "titulo": "Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar",
+   "resumo": "Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027 The post Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar appeared first on...",
+   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:13:20-03:00"
+  },
+  {
+   "titulo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
+   "resumo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas Grupos hackers estão usando inteligência artificial para acelerar invasões , identificar informações sensíveis em grandes volumes de dados roubados e ampliar esquemas de extorsão. Uma...",
+   "link": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T17:10:00-03:00"
+  },
+  {
+   "titulo": "Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz",
+   "resumo": "Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz The post Parlamento da Noruega destitui presidente do comitê do Prêmio Nobel da Paz appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/mundo/parlamento-da-noruega-destitui-presidente-do-comite-do-premio-nobel-da-paz/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:06:57-03:00"
+  },
+  {
+   "titulo": "Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos",
+   "resumo": "País já registrou quatro mortes neste ano The post Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/saude/brasil-registra-quase-3-mil-casos-de-mpox-em-2026-maior-numero-em-quatro-anos/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T17:01:42-03:00"
+  },
+  {
+   "titulo": "Dunesday, lançamento simultâneo de Vingadores e Duna, vai repetir o fenômeno Barbenheimer?",
+   "resumo": "Dunesday, lançamento simultâneo de Vingadores e Duna, vai repetir o fenômeno Barbenheimer? Após meses de espera, o público finalmente vai poder ir ao cinema para acompanhar os lançamentos de Vingadores: Doutor Destino e Duna: Parte 3 , cujas estreias...",
+   "link": "https://canaltech.com.br/entretenimento/dunesday-lancamento-simultaneo-de-vingadores-e-duna-vai-repetir-o-fenomeno-barbenheimer/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T17:01:00-03:00"
+  },
+  {
+   "titulo": "SUV chinês com pegada esportiva fica no precinho em dezembro; veja condições",
+   "resumo": "SUV chinês com pegada esportiva fica no precinho em dezembro; veja condições O CAOA Changan Uni-T está no precinho em dezembro de 2026 para quem pode aproveitar as condições de venda direta para pessoas com deficiência (PcD). O SUV cupê de origem chinesa ,...",
+   "link": "https://canaltech.com.br/carros/suv-chines-com-pegada-esportiva-fica-no-precinho-em-dezembro-veja-condicoes/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T17:01:00-03:00"
+  },
+  {
+   "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
+   "resumo": "Segundo o Indec, dos 17 segmentos analisados, apenas 6 registraram alta anual no período; pecas e mineração foram destaque positivo, mas setor financeiro e indústria tiveram forte recuo The post PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão...",
+   "link": "https://www.infomoney.com.br/economia/pib-da-argentina-cai-16-no-3o-trimestre-e-confirma-recessao-tecnica-no-pais/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:57:07-03:00"
+  },
+  {
+   "titulo": "Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol",
+   "resumo": "Mais cedo, Dino havia determinado a suspensão da diplomação de Dallagnol até julgamento no TSE sobre candidatura The post Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/politica/mendonca-pede-vista-em-julgamento-de-decisao-de-fux-sobre-diplomacao-de-dallagnol/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:54:57-03:00"
+  },
+  {
+   "titulo": "LG leva tecnologia dos celulares para carros e consegue 5G mais rápido",
+   "resumo": "LG leva tecnologia dos celulares para carros e consegue 5G mais rápido A LG está levando sua experiência com antenas de celulares para o setor automotivo. A empresa concluiu, em parceria com a operadora T-Mobile, o primeiro teste de condução real de uma...",
+   "link": "https://canaltech.com.br/telecom/lg-leva-tecnologia-dos-celulares-para-carros-e-consegue-5g-mais-rapido/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T16:53:52-03:00"
+  },
+  {
+   "titulo": "Google começa a exibir anúncios nos resumos de IA no Brasil",
+   "resumo": "Publicidade chega aos resumos de IA e ao Modo IA da Busca, com links patrocinados e produtos do Shopping integrados às respostas. Google começa a exibir anúncios nos resumos de IA no Brasil",
+   "link": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
    "fonte": "Tecnoblog",
    "categoria": "tecnologia",
-   "data": "2026-12-15T16:43:48-03:00"
+   "data": "2026-12-16T16:53:14-03:00"
   },
   {
-   "titulo": "Mouse Logitech com fio: 8 modelos pra comprar em 2026",
-   "resumo": "Guia reúne os melhores mouses com fio da Logitech para jogos e trabalho; compare preços e escolha o modelo ideal para o seu uso no PC ou notebook Mouse Logitech com fio: 8 modelos pra comprar em 2026",
-   "link": "https://tecnoblog.net/guias/mouse-logitech-com-fio/",
-   "fonte": "Tecnoblog",
+   "titulo": "Taxas dos DIs têm variações modestas em dia sem gatilhos de operação no noticiário",
+   "resumo": "Mercado de DIs nesta quarta-feira foi marcado por volumes mais baixos e certa calmaria nas negociações The post Taxas dos DIs têm variações modestas em dia sem gatilhos de operação no noticiário appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:52:58-03:00"
+  },
+  {
+   "titulo": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
+   "resumo": "Banco alerta que fenômeno climático ainda pode estar subestimado pelo mercado e destaca impactos sobre alimentos, juros e empresas brasileiras; SLC Agrícola, MBRF e Rumo estão entre as ações mais expostas The post JPMorgan vê risco subestimado do El Niño e...",
+   "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-risco-subestimado-do-el-nino-e-aponta-acoes-brasileiras-afetadas/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:49:50-03:00"
+  },
+  {
+   "titulo": "Toffoli marca para dia 17 o julgamento sobre cronograma da reforma tributária",
+   "resumo": "Caso não seja adiado, cronograma da reforma tributária entra em vigor em 1º de janeiro The post Toffoli marca para dia 17 o julgamento sobre cronograma da reforma tributária appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:48:55-03:00"
+  },
+  {
+   "titulo": "Midea lança primeira lava e seca de três tambores do Brasil; veja o preço",
+   "resumo": "Midea lança primeira lava e seca de três tambores do Brasil; veja o preço A Midea anunciou a chegada da 3Wash, a primeira lava e seca de três tambores do Brasil. O eletrodoméstico permite lavar e secar até três cargas de roupas diferentes ao mesmo tempo, e...",
+   "link": "https://canaltech.com.br/eletro/midea-lanca-primeira-lava-e-seca-de-tres-tambores-do-brasil-veja-o-preco/",
+   "fonte": "Canaltech",
    "categoria": "tecnologia",
-   "data": "2026-12-15T15:47:57-03:00"
+   "data": "2026-12-16T16:43:49-03:00"
   },
   {
-   "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "resumo": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four...",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "titulo": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "resumo": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is...",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
    "fonte": "The Hacker News",
    "categoria": "seguranca",
-   "data": "2026-12-15T13:22:43-03:00"
+   "data": "2026-12-16T16:26:51-03:00"
   },
   {
-   "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "resumo": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "titulo": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
+   "resumo": "O Santander (SANB11) deu mais um passo rumo à sua oferta pública de aquisição de ações (OPA) por permuta. Na última terça-feira (15), a Comissão de Valores Mobiliários (CVM) concedeu o registro do Santander Espanha como emissor estrangeiro, categoria A. A...",
+   "link": "https://www.moneytimes.com.br/santander-avanca-com-opa-de-permuta-apos-ok-da-cvm-veja-o-que-muda-para-investidor/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:18:54-03:00"
+  },
+  {
+   "titulo": "Abiove cobra que importadores europeus paguem por aumento dos custos com soja para atender à EUDR",
+   "resumo": "É importante que o mercado europeu remunere o aumento de custos logísticos e de infraestrutura dos exportadores brasileiros de soja e farelo, devido a adequações para atender o Regulamento da União Europeia para Produtos Livres de Desmatamento (EUDR), disse o...",
+   "link": "https://www.moneytimes.com.br/importador-europeu-de-soja-do-brasil-deveria-remunerar-custos-da-eudr-diz-presidente-da-abiove/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:16:40-03:00"
+  },
+  {
+   "titulo": "Ouro fecha em queda de 2% com dólar forte e perspectiva de alta dos juros nos EUA",
+   "resumo": "A valorização da moeda norte-americana encarece o metal dourado",
+   "link": "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-alta-dos-juros-nos-eua-davs/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2026-12-16T16:16:21-03:00"
+  },
+  {
+   "titulo": "Meta libera modo de voz do Muse para brasileiros",
+   "resumo": "Conversa em tempo real permite fazer pedidos ao agente de IA enquanto ele executa tarefas em segundo plano. Liberação é gradual e deve ser concluída nesta quinta-feira (17). Meta libera modo de voz do Muse para brasileiros",
+   "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T16:14:02-03:00"
+  },
+  {
+   "titulo": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027",
+   "resumo": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027 A Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O UFS 5.0 , novo padrão de armazenamento...",
+   "link": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T16:07:05-03:00"
+  },
+  {
+   "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "resumo": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
-   "data": "2026-12-15T13:18:25-03:00"
+   "data": "2026-12-16T16:04:36-03:00"
   },
   {
-   "titulo": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "resumo": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is...",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "titulo": "The End of Anna's Archive",
+   "resumo": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 902 # Comments: 210",
+   "link": "https://annas-archive.gl/",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-16T15:58:40-03:00"
+  },
+  {
+   "titulo": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "resumo": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the...",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
    "fonte": "The Hacker News",
    "categoria": "seguranca",
-   "data": "2026-12-15T13:10:25-03:00"
+   "data": "2026-12-16T15:49:03-03:00"
   },
   {
-   "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
-   "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "titulo": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
+   "resumo": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
+   "link": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T15:28:47-03:00"
+  },
+  {
+   "titulo": "Motorola signature 27: conheça o sistema de câmeras que conquistou 173 pontos no DXOMARK",
+   "resumo": "Smartphone ultra premium da Motorola traz recursos inéditos como Action Sensor, e é equipado com sensor Sony LYTIA de 50 MP, teleobjetiva de 200 MP e zoom de até 100x. Motorola signature 27: conheça o sistema de câmeras que conquistou 173 pontos no DXOMARK",
+   "link": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-o-sistema-de-cameras-que-conquistou-173-pontos-no-dxomark/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T15:19:07-03:00"
+  },
+  {
+   "titulo": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "resumo": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
-   "data": "2026-12-15T13:00:30-03:00"
+   "data": "2026-12-16T15:15:05-03:00"
+  },
+  {
+   "titulo": "Google lança IA de cibersegurança com acesso restrito",
+   "resumo": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa. Google lança IA de cibersegurança com acesso restrito",
+   "link": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T15:12:52-03:00"
+  },
+  {
+   "titulo": "Claude permite criar widgets personalizados no iPhone e Android",
+   "resumo": "Recurso está em beta para assinantes Pro, Max e Ultra. Widgets que consultam a IA consomem a cota do plano. Claude permite criar widgets personalizados no iPhone e Android",
+   "link": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T14:48:48-03:00"
+  },
+  {
+   "titulo": "How to use evals to make GitHub Copilot more effective",
+   "resumo": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "fonte": "GitHub Blog",
+   "categoria": "dev",
+   "data": "2026-12-16T14:31:44-03:00"
+  },
+  {
+   "titulo": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "resumo": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said...",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T14:00:55-03:00"
+  },
+  {
+   "titulo": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "resumo": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been...",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T13:56:17-03:00"
+  },
+  {
+   "titulo": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "resumo": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 169 # Comments: 57",
+   "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-16T13:53:55-03:00"
+  },
+  {
+   "titulo": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "resumo": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-16T13:46:07-03:00"
+  },
+  {
+   "titulo": "Governo sanciona novo imposto sobre big techs; veja o que muda",
+   "resumo": "Cide-Digital começa a valer em abril de 2027 e incide sobre receitas com publicidade, intermediação e exploração de dados. Governo sanciona novo imposto sobre big techs; veja o que muda",
+   "link": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
+   "fonte": "Tecnoblog",
+   "categoria": "tecnologia",
+   "data": "2026-12-16T13:32:13-03:00"
+  },
+  {
+   "titulo": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "resumo": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 158 # Comments: 154",
+   "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2026-12-16T13:24:50-03:00"
+  },
+  {
+   "titulo": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-16T12:28:51-03:00"
+  },
+  {
+   "titulo": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "resumo": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian...",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T12:16:11-03:00"
+  },
+  {
+   "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "resumo": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of...",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T09:54:08-03:00"
+  },
+  {
+   "titulo": "Rebuild the planet",
+   "resumo": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier...",
+   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T08:46:04-03:00"
+  },
+  {
+   "titulo": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "resumo": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084,...",
+   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-16T08:24:34-03:00"
   },
   {
    "titulo": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -384,70 +448,6 @@
    "fonte": "GitHub Blog",
    "categoria": "dev",
    "data": "2026-12-15T13:00:00-03:00"
-  },
-  {
-   "titulo": "Cloud security: Credentials can be rotated, but trust can't",
-   "resumo": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and...",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-15T12:01:11-03:00"
-  },
-  {
-   "titulo": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "resumo": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari,...",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T11:27:17-03:00"
-  },
-  {
-   "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "resumo": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the...",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T09:40:00-03:00"
-  },
-  {
-   "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "resumo": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an...",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T09:35:00-03:00"
-  },
-  {
-   "titulo": "Woolworths reports $180 million sales loss after cyberattacks",
-   "resumo": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-15T08:14:19-03:00"
-  },
-  {
-   "titulo": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "resumo": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and...",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T08:00:00-03:00"
-  },
-  {
-   "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "resumo": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as...",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T06:27:30-03:00"
-  },
-  {
-   "titulo": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "resumo": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to...",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-15T05:46:42-03:00"
   },
   {
    "titulo": "This Week in Spring - December 15th, 2026",
