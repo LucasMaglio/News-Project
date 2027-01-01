@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T16:41:55.649766-03:00",
+ "gerado_em": "2027-01-01T16:40:01.866643-03:00",
  "janela_horas": 48,
  "total": 56,
  "por_categoria": {
@@ -10,180 +10,340 @@
  },
  "itens": [
   {
-   "titulo": "Show DEV: Build and share your agents securely with Semagentic",
-   "resumo": "As I poked around building my own agents, the idea of having someone else's code that can literally talk to me constantly looking, reading and running things on my computer scared the heck out of my daylight. As a system software engineer by trade (I spent...",
-   "link": "https://dev.to/metarooster/show-dev-build-and-share-your-agents-securely-with-semagentic-48da",
+   "titulo": "Deposits on one network grew 116.9% in 30 days: four rules behind a chain TVL growth number",
+   "resumo": "\"Deposits on Stable grew 116.9% in 30 days\" sounds like a simple fact. It is a division between two days, and the answer depends on which two days you pick. This is how we build the number at DeepGyre, using the reading in our January 1 brief, and where it...",
+   "link": "https://dev.to/deepgyre/deposits-on-one-network-grew-1169-in-30-days-four-rules-behind-a-chain-tvl-growth-number-792",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:57-03:00"
+   "data": "2027-01-01T16:38:07-03:00"
   },
   {
-   "titulo": "A Python replay for a black-hole scattering result",
-   "resumo": "Changing the sign of a complex coefficient’s imaginary component leaves its magnitude unchanged. A replay of a scattering table needs to check both components, since phase matters when contributions are added. Appendix A of Paul Wishall’s finite-band...",
-   "link": "https://dev.to/paul_wishall_3f895273eeab/a-python-replay-for-a-black-hole-scattering-result-3img",
+   "titulo": "Keeping Tenant Results Isolated When Querying Document Embeddings for Marketplace Search",
+   "resumo": "Short answer: Query document embeddings with POST /v1/vector/query , and make tenant authorization, metadata constraints, and outcome validation backend responsibilities. For a marketplace page watcher, that boundary is more important than the choice of...",
+   "link": "https://dev.to/ulyssesdonovan1529/keeping-tenant-results-isolated-when-querying-document-embeddings-for-marketplace-search-6l2",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:57-03:00"
+   "data": "2027-01-01T16:37:38-03:00"
   },
   {
-   "titulo": "Why Your Soil Volume Calculator Fails After One Rain",
-   "resumo": "To calculate the volume of air in soil, subtract the solid mineral volume and the volumetric water content from the total bulk soil volume: V_air = V_total * (1 - (bulkDensity / particleDensity) - volumetricWater) . In a typical garden loam with a bulk...",
-   "link": "https://dev.to/maeveoconnor/why-your-soil-volume-calculator-fails-after-one-rain-2m7j",
+   "titulo": "The path to AI FDE #85: The role landscape: FDE, solutions engineer, consultant, product engineer",
+   "resumo": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. #84 listed what two postings say an FDE does. Now the neighbours. If you search “FDE”, you’ll also find solutions engineers, consultants and product...",
+   "link": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-85-the-role-landscape-fde-solutions-engineer-consultant-product-engineer-5d3a",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:25-03:00"
+   "data": "2027-01-01T16:36:55-03:00"
   },
   {
-   "titulo": "Yes, It's Another DevKit Post. I Promise I Have Other Hobbies.",
-   "resumo": "At this point, DevKit and I are probably spending more time together than I spend sleeping. Anyway, here's another update. I've been working on DevKit , a local-first developer diagnostics CLI written in Rust. And this time, I've got a small milestone: I've...",
-   "link": "https://dev.to/necoz/yes-its-another-devkit-post-i-promise-i-have-other-hobbies-2gmo",
+   "titulo": "Two emails to my own students opened at a fifth of my usual rate. What is wrong with this copy?",
+   "resumo": "I teach cybersecurity courses on Udemy, in Arabic, to a large learner base. Udemy lets an instructor email their own students twice a month per course, so those two emails are the most direct access I have to an audience I already earned. My last two...",
+   "link": "https://dev.to/minamagdyrushdy/two-emails-to-my-own-students-opened-at-a-fifth-of-my-usual-rate-what-is-wrong-with-this-copy-447a",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:22-03:00"
+   "data": "2027-01-01T16:36:43-03:00"
   },
   {
-   "titulo": "Kroki’s secure-mode boundary and CVE-2026-162920",
-   "resumo": "Kroki’s secure-mode boundary and CVE-2026-162920 CVE-2026-162920 shows why a renderer’s security mode must be evaluated across its full conversion pipeline. Kroki’s v0.37.1 security notes describe a path from untrusted TikZ input to command execution through...",
-   "link": "https://dev.to/johnettagaweraks/krokis-secure-mode-boundary-and-cve-2026-162920-32ai",
+   "titulo": "Revisar código generado por IA en AWS: checklist práctico de seguridad y costos",
+   "resumo": "La IA puede generar en segundos una función Lambda, una política IAM o una plantilla de infraestructura. El problema no es generarla: es desplegarla sin revisar. Este checklist te ayuda a revisar código generado por IA en AWS antes de que toque tu cuenta. Los...",
+   "link": "https://dev.to/cloudmasteritmx/revisar-codigo-generado-por-ia-en-aws-checklist-practico-de-seguridad-y-costos-1ifo",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:22-03:00"
+   "data": "2027-01-01T16:35:28-03:00"
   },
   {
-   "titulo": "Why Your 3mm Finger Joint Box Fails Fit (And SVG Math)",
-   "resumo": "In woodworking and laser-cut fabrication, a box joint uses symmetrical, uniformly spaced square fingers along the entire edge of two mating boards, whereas a finger joint (often called a comb joint or variable tab-and-slot joint) can use asymmetric,...",
-   "link": "https://dev.to/owenmercer/why-your-3mm-finger-joint-box-fails-fit-and-svg-math-ggn",
+   "titulo": "What an AQL sampling table actually computes (and a 25-vector check in Python)",
+   "resumo": "Disclosure: this article was written by an AI coding agent, and every number below was read from a local run of the Python script it describes on 2027-01-02. The code excerpts are copied from that script. This is about reading published sampling tables — it...",
+   "link": "https://dev.to/jboysgqkrivw/what-an-aql-sampling-table-actually-computes-and-a-25-vector-check-in-python-3dh0",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:31:02-03:00"
+   "data": "2027-01-01T16:35:14-03:00"
   },
   {
-   "titulo": "Turn a DOI into a formatted citation with one HTTP request",
-   "resumo": "Most citation tools start the same way: someone pastes a DOI and expects a finished reference. You don't need a scraper or a paid API for that. DOI content negotiation lets you ask doi.org for the metadata in the format you want, using only the Accept header....",
-   "link": "https://dev.to/jarrar_haiderbajwa_70462/turn-a-doi-into-a-formatted-citation-with-one-http-request-kg6",
+   "titulo": "The 27-Year-Old OpenBSD Bug AI Found and What It Teaches Us About Legacy Code",
+   "resumo": "In November 1998, Niels Provos added TCP selective and forward acknowledgments to OpenBSD. More than 27 years later, Anthropic reported that Claude Mythos Preview had found a kernel-crash bug in that code. Provos traced it back to his own work. OpenBSD...",
+   "link": "https://dev.to/mohammed_emad/the-27-year-old-openbsd-bug-ai-found-and-what-it-teaches-us-about-legacy-code-2982",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:30:44-03:00"
+   "data": "2027-01-01T16:35:05-03:00"
   },
   {
-   "titulo": "Pattern Scale Calculator: Linear vs Piecewise SVG Math",
-   "resumo": "To convert a 10 point CGPA to a 4 point GPA, multiply your 10-point score by 0.4 (using (cgpa / 10) * 4 ) for a direct proportional scale, or apply a piecewise threshold table when your institution maps grades non-linearly. For example, an 8.5 CGPA converts...",
-   "link": "https://dev.to/evelynvance/pattern-scale-calculator-linear-vs-piecewise-svg-math-31oh",
+   "titulo": "Two successful replies, one API call. Testing retries in an MCP tool",
+   "resumo": "An agent gets permission to call a model once. The provider answers, the connector saves the result, and then the connection drops. The caller never sees the reply. What should happen on retry? In our test the caller can get a successful reply twice. The...",
+   "link": "https://dev.to/anshin000/two-successful-replies-one-api-call-testing-retries-in-an-mcp-tool-116m",
    "fonte": "dev.to",
    "categoria": "dev",
-   "data": "2026-12-31T16:30:41-03:00"
+   "data": "2027-01-01T16:32:53-03:00"
   },
   {
-   "titulo": "Every new Democrat in the House has campaign money from people at Anthropic",
-   "resumo": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 185 # Comments: 93",
-   "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-31T16:00:34-03:00"
+   "titulo": "Quina da Mega da Virada: veja quantas apostas foram premiadas em cada estado",
+   "resumo": "Lista da Caixa tem ganhadores em todo o país; dois apostadores do interior e do litoral de SP levaram R$ 520 mil cada um The post Quina da Mega da Virada: veja quantas apostas foram premiadas em cada estado appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/quina-da-mega-da-virada-veja-quantas-apostas-foram-premiadas-em-cada-estado/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T16:29:00-03:00"
   },
   {
-   "titulo": "10 jogos que floparam forte em 2026",
-   "resumo": "10 jogos que floparam forte em 2026 O ano de 2026 foi espetacular para os jogadores, com diversos títulos de sucesso como GTA 6 , The Legend of Zelda: Ocarina of Time , 007 First Light e vários outros que surpreenderam e trouxeram diversão a milhões de...",
-   "link": "https://canaltech.com.br/games/jogos-floparam-forte-2026/",
+   "titulo": "Mega da Virada tem dezena sorteada pela 1ª vez na história; veja quais nunca saíram",
+   "resumo": "Outros cinco números de 2026 já tinham aparecido em edições anteriores, e um deles agora divide a liderança dos mais sorteados The post Mega da Virada tem dezena sorteada pela 1ª vez na história; veja quais nunca saíram appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/consumo/mega-da-virada-tem-dezena-sorteada-pela-1a-vez-na-historia-veja-quais-nunca-sairam/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T16:10:50-03:00"
+  },
+  {
+   "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+   "resumo": "O trabalhador recebeu os primeiros socorros de brigadistas da empresa responsável pela obra e do Palácio do Planalto que estavam no local The post Trabalhador cai durante montagem de estrutura para posse de Lula appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T15:56:02-03:00"
+  },
+  {
+   "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+   "resumo": "Ao todo, Lula vetou 97 dispositivos da LDO. Os vetos foram publicados em edição extra do Diário Oficial da União (DOU) de quinta-feira, 31 The post Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas appeared first on...",
+   "link": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T15:20:07-03:00"
+  },
+  {
+   "titulo": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
+   "resumo": "A médica atuava na Atenção Primária à Saúde The post Quem era a médica que morreu em desabamento durante réveillon em Salvador appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/brasil/quem-era-a-medica-que-morreu-em-desabamento-durante-reveillon-em-salvador/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T15:10:21-03:00"
+  },
+  {
+   "titulo": "BYD encerra 2026 como 4ª maior montadora do Brasil, quase dobrando participação",
+   "resumo": "A empresa, que opera uma fábrica de automóveis em Camaçari, na Bahia, registrou 243.972 emplacamentos de veículos no Brasil no ano passado The post BYD encerra 2026 como 4ª maior montadora do Brasil, quase dobrando participação appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/business/byd-encerra-2026-como-4a-maior-montadora-do-brasil-quase-dobrando-participacao/",
+   "fonte": "InfoMoney",
+   "categoria": "mercado",
+   "data": "2027-01-01T15:10:00-03:00"
+  },
+  {
+   "titulo": "Como fazer uma calculadora de churrasco com o Muse",
+   "resumo": "Como fazer uma calculadora de churrasco com o Muse O Canaltech usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar uma calculadora de churrasco que indica quanta carne comprar de acordo com o número de convidados e a duração do...",
+   "link": "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
    "fonte": "Canaltech",
    "categoria": "tecnologia",
-   "data": "2026-12-31T16:00:00-03:00"
+   "data": "2027-01-01T15:00:05-03:00"
   },
   {
-   "titulo": "De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda",
-   "resumo": "Diferenças de fuso horário e a Linha Internacional de Data permitem que passageiros cheguem ao destino no ano anterior ao da partida no calendário local The post De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda appeared first on...",
-   "link": "https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/",
+   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+   "resumo": "A medida integra um pacote do BC para conter o superendividamento das famílias The post Cartões de crédito terão novas regras a partir de janeiro appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
    "fonte": "InfoMoney",
    "categoria": "mercado",
-   "data": "2026-12-31T15:57:00-03:00"
+   "data": "2027-01-01T15:00:00-03:00"
   },
   {
-   "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-   "resumo": "Aberturas ocorrem após a conclusão das negociações sanitárias e fitossanitárias pelo governo brasileiro The post Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+   "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "resumo": "Benefício vale para nascimento, adoção e guarda judicial The post Salário-paternidade pode ser pedido a partir desta sexta; entenda appeared first on InfoMoney .",
+   "link": "https://www.infomoney.com.br/minhas-financas/salario-paternidade-pode-ser-pedido-a-partir-desta-sexta-entenda/",
    "fonte": "InfoMoney",
    "categoria": "mercado",
-   "data": "2026-12-31T15:27:00-03:00"
+   "data": "2027-01-01T15:00:00-03:00"
   },
   {
-   "titulo": "Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões",
-   "resumo": "O segundo a acumular mais dinheiro foi o também britânico Anthony Joshua The post Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/business/britanico-tyson-fury-e-o-boxeador-com-maior-faturamento-em-2026-r-697-milhoes/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-31T15:15:00-03:00"
-  },
-  {
-   "titulo": "“Homem Marlboro”, Peter Walker morre aos 99 anos",
-   "resumo": "Ator também fez carreira na Broadway e participou de séries clássicas da televisão americana The post “Homem Marlboro”, Peter Walker morre aos 99 anos appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mundo/homem-marlboro-peter-walker-morre-aos-99-anos/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-31T15:00:13-03:00"
-  },
-  {
-   "titulo": "10 novidades que chegaram ao Instagram em 2026",
-   "resumo": "10 novidades que chegaram ao Instagram em 2026 O Instagram mudou bastante em 2026 com novas ferramentas e até uma assinatura paga com recursos exclusivos. A base do app ainda é a mesma, mas existem mais opções para editar vídeos e personalizar o feed. Outra...",
-   "link": "https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-31T15:00:00-03:00"
-  },
-  {
-   "titulo": "Papa Leão XIV encerra 2026 com apelo à educação de crianças e jovens",
-   "resumo": "Durante celebração de fim de ano no Vaticano, pontífice também destacou a fé e a esperança como caminhos para enfrentar os desafios do mundo The post Papa Leão XIV encerra 2026 com apelo à educação de crianças e jovens appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mundo/papa-leao-xiv-encerra-2026-com-apelo-a-educacao-de-criancas-e-jovens/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-31T14:42:29-03:00"
-  },
-  {
-   "titulo": "Most frontier labs are tracking you, and you cannot stop them",
-   "resumo": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 332 # Comments: 143",
-   "link": "https://awfulaitools.com/blog",
+   "titulo": "TRELLIS.3",
+   "resumo": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 276 # Comments: 102",
+   "link": "https://microsoft.github.io/TRELLIS.3/",
    "fonte": "Hacker News",
    "categoria": "dev",
-   "data": "2026-12-31T14:22:05-03:00"
+   "data": "2027-01-01T14:06:58-03:00"
   },
   {
-   "titulo": "9 jogos brasileiros para ficar de olho em 2027",
-   "resumo": "9 jogos brasileiros para ficar de olho em 2027 Após um ano repleto de jogos produzidos no Brasil, com 9 Kings saindo do Acesso Antecipado, o retorno do pioneiro Outlive e a estreia de A Investigação Póstuma , a indústria de games brasileira segue a todo vapor...",
-   "link": "https://canaltech.com.br/games/jogos-brasileiros-mais-esperados-para-2027/",
+   "titulo": "8 remakes de jogos mais aguardados para 2027",
+   "resumo": "8 remakes de jogos mais aguardados para 2027 Não é segredo para ninguém que os remakes têm dominado a indústria nos últimos anos. Em 2026, por exemplo, um dos jogos mais bem avaliados do ano foi nada menos que The Legend of Zelda: Ocarina of Time Remake ....",
+   "link": "https://canaltech.com.br/games/remakes-jogos-mais-aguardados-2027/",
    "fonte": "Canaltech",
    "categoria": "tecnologia",
-   "data": "2026-12-31T14:00:00-03:00"
+   "data": "2027-01-01T14:00:00-03:00"
   },
   {
-   "titulo": "Site e app da Caixa ficam fora do ar a horas do fim das apostas da Mega da Virada",
-   "resumo": "Prazo termina às 22h; banco atribui fila virtual ao alto volume de acessos The post Site e app da Caixa ficam fora do ar a horas do fim das apostas da Mega da Virada appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/site-e-app-da-caixa-ficam-fora-do-ar-a-horas-do-fim-das-apostas-da-mega-da-virada/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-31T13:51:05-03:00"
+   "titulo": "Galaxy S25 ou Galaxy S26: qual comprar em 2027?",
+   "resumo": "Galaxy S25 ou Galaxy S26: qual comprar em 2027? Trocar de smartphone topo de linha na virada para 2027 pode trazer um dilema comum no bolso de quem acompanha os celulares da Samsung: vale economizar levando o Galaxy S25 , ou o melhor caminho é investir modelo...",
+   "link": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2027-01-01T13:00:00-03:00"
   },
   {
-   "titulo": "Bon Jovi, U2, Sandy e Junior e mais: Os shows confirmados para 2027 no Brasil",
-   "resumo": "2027 promete ser um ano bem movimentado para os fãs de música The post Bon Jovi, U2, Sandy e Junior e mais: Os shows confirmados para 2027 no Brasil appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/consumo/bon-jovi-u2-sandy-e-junior-e-mais-os-shows-confirmados-para-2027-no-brasil/",
-   "fonte": "InfoMoney",
-   "categoria": "mercado",
-   "data": "2026-12-31T13:36:43-03:00"
-  },
-  {
-   "titulo": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-   "resumo": "Article URL:...",
-   "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "titulo": "What if the bottleneck is software demand, not supply?",
+   "resumo": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 204 # Comments: 225",
+   "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "fonte": "Hacker News",
    "categoria": "dev",
-   "data": "2026-12-31T13:22:24-03:00"
+   "data": "2027-01-01T12:43:02-03:00"
   },
   {
-   "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
-   "resumo": "Resultado ficou abaixo da previsão de analistas consultados pela FactSet The post Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
-   "fonte": "InfoMoney",
+   "titulo": "Uma aposta simples e 6 bolões com quase 300 ganhadores dividem prêmio de R$ 905 milhões da Mega da Virada de 2026",
+   "resumo": "O prêmio de mais de R$ 900 milhões da Mega da Virada de 2026 será dividido entre quase 300 ganhadores. Sete apostas cravaram as dezenas 05, 15, 35, 49, 54 e 59, válidas pelo concurso 3100 da Mega-Sena. Cada bilhete premiado dará acesso a R$ 129.299.651,00....",
+   "link": "https://www.moneytimes.com.br/mega-da-virada-2026-rateio-ganhadores-rsgp/",
+   "fonte": "Money Times",
    "categoria": "mercado",
-   "data": "2026-12-31T13:19:00-03:00"
+   "data": "2027-01-01T12:36:59-03:00"
+  },
+  {
+   "titulo": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "resumo": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 357 # Comments: 297",
+   "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2027-01-01T12:04:49-03:00"
+  },
+  {
+   "titulo": "10 carros que serão lançados no Brasil em 2027",
+   "resumo": "10 carros que serão lançados no Brasil em 2027 O ano de 2027 promete ser movimentado para o mercado automotivo brasileiro. As fabricantes já começaram a antecipar seus próximos passos , com lançamentos que vão de picapes inéditas , prontas para derrubar as...",
+   "link": "https://canaltech.com.br/carros/10-carros-que-serao-lancados-no-brasil-em-2027/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2027-01-01T12:01:00-03:00"
+  },
+  {
+   "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+   "resumo": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, informou a empresa nessa sexta-feira (1). O preço médio de venda de querosene de aviação às distribuidoras tem uma redução de R$1,41 por litro em relação ao mês...",
+   "link": "https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2027-01-01T11:32:31-03:00"
+  },
+  {
+   "titulo": "Confira os números da Mega da Virada de 2026",
+   "resumo": "A Caixa Econômica Federal acaba de sortear os números válidos pela Mega da Virada de 2026. As dezenas expelidas pelo globo da sorte no fim da manhã desta sexta-feira (1) foram as seguintes: 05, 15, 35, 49, 54 e 59. O valor final do prêmio principal ficou em...",
+   "link": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2027-01-01T11:13:14-03:00"
+  },
+  {
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira (1). Prevista em lei complementar sancionada em outubro do ano passado, a medida dispensa qualquer...",
+   "link": "https://www.moneytimes.com.br/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta-mazv/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2027-01-01T11:00:00-03:00"
+  },
+  {
+   "titulo": "O que o Muse pode fazer pelo WhatsApp?",
+   "resumo": "O que o Muse pode fazer pelo WhatsApp? Já imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar ofertas ou lembrar você de compromissos? Esse é o papel do Muse, o agente pessoal de...",
+   "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2027-01-01T11:00:00-03:00"
+  },
+  {
+   "titulo": "Assista aqui ao sorteio da Mega da Virada de 2026",
+   "resumo": "Um dos momentos mais aguardados dos festejos de ano-novo finalmente chegou. A Caixa Econômica Federal vai sortear dentro de alguns instantes a Mega da Virada de 2026. A expectativa é de que o globo da sorte comece a girar às 11h desta sexta-feira (1). Na...",
+   "link": "https://www.moneytimes.com.br/assista-aqui-ao-sorteio-mega-da-virada-rsgp/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2027-01-01T10:42:00-03:00"
+  },
+  {
+   "titulo": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "resumo": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2027-01-01T10:31:39-03:00"
+  },
+  {
+   "titulo": "Galaxy S26 Ultra: quanto vale pagar depois da Black Friday?",
+   "resumo": "Galaxy S26 Ultra: quanto vale pagar depois da Black Friday? A Black Friday já passou, mas você ainda pensa em comprar um Galaxy S26 Ultra ? Fizemos um comparativo de quanto ele custou na época da promoção e quanto está custando atualmente para você ponderar...",
+   "link": "https://canaltech.com.br/smartphone/galaxy-s26-ultra-quanto-vale-pagar-depois-da-black-friday/",
+   "fonte": "Canaltech",
+   "categoria": "tecnologia",
+   "data": "2027-01-01T10:30:00-03:00"
+  },
+  {
+   "titulo": "Ask HN: What career will you switch to when AI replaces developers?",
+   "resumo": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 169 # Comments: 367",
+   "link": "https://news.ycombinator.com/item?id=51146328",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2027-01-01T10:04:49-03:00"
+  },
+  {
+   "titulo": "localhost has automatic subdomains",
+   "resumo": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 677 # Comments: 146",
+   "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "fonte": "Hacker News",
+   "categoria": "dev",
+   "data": "2027-01-01T09:46:10-03:00"
+  },
+  {
+   "titulo": "China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’",
+   "resumo": "A China divulgou nesta sexta-feira (1°) uma proposta preliminar de uma nova lei abrangente para tratar do uso de inteligência artificial, que prevê penalidades legais e financeiras para provedores de IA e exige que eles mantenham seus modelos sob controle, ao...",
+   "link": "https://www.moneytimes.com.br/china-pede-controles-rigidos-sobre-ia-para-conter-riscos-extremos-em-novo-projeto-de-lei-mazv/",
+   "fonte": "Money Times",
+   "categoria": "mercado",
+   "data": "2027-01-01T09:15:21-03:00"
+  },
+  {
+   "titulo": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "resumo": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual...",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T08:30:00-03:00"
+  },
+  {
+   "titulo": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "resumo": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own...",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T08:20:28-03:00"
+  },
+  {
+   "titulo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "resumo": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we...",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T07:32:44-03:00"
+  },
+  {
+   "titulo": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "resumo": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization...",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T04:02:29-03:00"
+  },
+  {
+   "titulo": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "resumo": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and...",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T03:54:38-03:00"
+  },
+  {
+   "titulo": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to...",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2027-01-01T02:47:13-03:00"
+  },
+  {
+   "titulo": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "resumo": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer...",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "fonte": "The Hacker News",
+   "categoria": "seguranca",
+   "data": "2026-12-31T23:03:26-03:00"
+  },
+  {
+   "titulo": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "resumo": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "fonte": "BleepingComputer",
+   "categoria": "seguranca",
+   "data": "2026-12-31T17:56:54-03:00"
   },
   {
    "titulo": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -192,14 +352,6 @@
    "fonte": "BleepingComputer",
    "categoria": "seguranca",
    "data": "2026-12-31T13:14:11-03:00"
-  },
-  {
-   "titulo": "iPhone 16e: quanto vale pagar depois em 2027?",
-   "resumo": "iPhone 16e: quanto vale pagar depois em 2027? O iPhone 16e de 128 GB foi um dos destaques entre os celulares da Apple na Black Friday de 2026. O aparelho chegou a R$ 2.856 no Pix , mas depois da temporada de descontos, o preço subiu. Hoje, ainda é possível...",
-   "link": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-31T13:00:04-03:00"
   },
   {
    "titulo": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -226,28 +378,12 @@
    "data": "2026-12-31T12:17:26-03:00"
   },
   {
-   "titulo": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-   "resumo": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 201 # Comments: 196",
-   "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "fonte": "Hacker News",
-   "categoria": "dev",
-   "data": "2026-12-31T12:09:24-03:00"
-  },
-  {
    "titulo": "Custo-benefício: JBL Quantum 100M2 custa menos de R$ 155 na Amazon",
    "resumo": "Quantum 100M2 tem drivers de 40 mm, compatibilidade com PC e consoles e som imersivo; headset da JBL sai 33% mais barato que o preço original em oferta no Pix Custo-benefício: JBL Quantum 100M2 custa menos de R$ 155 na Amazon",
    "link": "https://tecnoblog.net/achados/custo-beneficio-jbl-quantum-100m2-custa-menos-de-r-155-na-amazon/",
    "fonte": "Tecnoblog",
    "categoria": "tecnologia",
    "data": "2026-12-31T12:06:12-03:00"
-  },
-  {
-   "titulo": "5 tecnologias para carros que marcaram o ano de 2026",
-   "resumo": "5 tecnologias para carros que marcaram o ano de 2026 A indústria automotiva chegou a 2026 mostrando que inovação não significa apenas colocar um motor elétrico no lugar do propulsor a combustão. As montadoras estão trabalhando em diferentes caminhos para...",
-   "link": "https://canaltech.com.br/carros/5-tecnologias-para-carros-que-marcaram-o-ano-de-2026/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-31T12:01:00-03:00"
   },
   {
    "titulo": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -274,28 +410,12 @@
    "data": "2026-12-31T11:28:13-03:00"
   },
   {
-   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-   "resumo": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, em uma tentativa de reduzir a dependência do país do abastecimento estrangeiro e expandir sua indústria doméstica de...",
-   "link": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T11:21:11-03:00"
-  },
-  {
    "titulo": "Firefox ganhou 8 milhões de usuários com pressão da UE sobre Google e Apple",
    "resumo": "CEO da Mozilla atribui crescimento à regra europeia que exige navegadores concorrentes em iPhones e Androids. Firefox ganhou 8 milhões de usuários com pressão da UE sobre Google e Apple",
    "link": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple/",
    "fonte": "Tecnoblog",
    "categoria": "tecnologia",
    "data": "2026-12-31T11:13:36-03:00"
-  },
-  {
-   "titulo": "7 motivos para usar o agente de IA Muse",
-   "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde às suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e até cria pequenos aplicativos para facilitar sua rotina. Essa é a proposta do Muse ,...",
-   "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-   "fonte": "Canaltech",
-   "categoria": "tecnologia",
-   "data": "2026-12-31T11:00:05-03:00"
   },
   {
    "titulo": "Melhor monitor Dell: 10 modelos para comprar em 2027",
@@ -322,78 +442,6 @@
    "data": "2026-12-31T10:21:17-03:00"
   },
   {
-   "titulo": "Pix do BRB segue fora do ar após ‘ocorrência de segurança’",
-   "resumo": "Clientes do BRB relataram nesta quinta-feira (31) nas redes sociais que as transações com Pix no banco continuam fora do ar. A suspensão no serviço acontece desde ontem (30), quando a instituição financeira comunicou uma “ocorrência de segurança restrita ao...",
-   "link": "https://www.moneytimes.com.br/pix-do-brb-fica-fora-do-ar-apos-ocorrencia-de-seguranca-laml/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T09:21:05-03:00"
-  },
-  {
-   "titulo": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "resumo": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat...",
-   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-31T08:54:01-03:00"
-  },
-  {
-   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução",
-   "resumo": "O Governo Federal prorrogará até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, informou o Ministério da Fazenda nesta quinta-feira (31). A prorrogação, no entanto, terá alteração no valor: o desconto passará a ser R$ 0,79 por litro. De...",
-   "link": "https://www.moneytimes.com.br/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-mas-altera-valor/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T08:31:17-03:00"
-  },
-  {
-   "titulo": "Mega da Virada 2026: prazo para apostar no prêmio de R$ 1 bilhão termina hoje",
-   "resumo": "Quinta-feira, 31 de dezembro de 2026. O ano termina hoje e quem está ansioso pela Mega da Virada de 2026 precisa ficar atento ao relógio. Tradicionalmente realizado na noite de réveillon, o concurso especial da Mega-Sena mudou de data e horário. Desta vez, o...",
-   "link": "https://www.moneytimes.com.br/mega-da-virada-prazo-para-apostar-rsgp/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T07:14:00-03:00"
-  },
-  {
-   "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-   "resumo": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a saltar quase 60%, outras viram seus valores de mercado encolherem pela...",
-   "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T07:00:00-03:00"
-  },
-  {
-   "titulo": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-   "resumo": "O Ano-Novo altera o funcionamento de bancos, Bolsa de Valores (B3), Correios, Instituto Nacional do Seguro Social (INSS) e outros serviços em todo o Brasil. Enquanto algumas atividades serão suspensas, outras, como o Pix, operam normalmente. Confira como será...",
-   "link": "https://www.moneytimes.com.br/b3-abre-no-ano-novo-saiba-como-ficam-as-negociacoes-na-bolsa-atendimento-dos-bancos-e-mais-mlem/",
-   "fonte": "Money Times",
-   "categoria": "mercado",
-   "data": "2026-12-31T06:30:00-03:00"
-  },
-  {
-   "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "resumo": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing...",
-   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-31T05:51:31-03:00"
-  },
-  {
-   "titulo": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of...",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-31T05:48:35-03:00"
-  },
-  {
-   "titulo": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "resumo": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768,...",
-   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-31T05:34:19-03:00"
-  },
-  {
    "titulo": "New Vim flaw allows Linux, macOS command execution when opening files",
    "resumo": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
@@ -402,60 +450,12 @@
    "data": "2026-12-31T05:15:23-03:00"
   },
   {
-   "titulo": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "resumo": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The...",
-   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-30T23:17:50-03:00"
-  },
-  {
-   "titulo": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-   "resumo": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials,...",
-   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-30T22:18:44-03:00"
-  },
-  {
-   "titulo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "resumo": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a...",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "fonte": "The Hacker News",
-   "categoria": "seguranca",
-   "data": "2026-12-30T22:14:13-03:00"
-  },
-  {
    "titulo": "A Bootiful Podcast: JetBrains' Sebastian Aigner on Kotlin Compose Multiplatform",
    "resumo": "Hi, Spring and Kotlin fans! If you’ve been wondering how one codebase can reach Android, iOS, desktop, web, and even more, this is the conversation to listen to. Sebastian Aignar, developer advocate for Kotlin, Kotlin Multiplatform, and Compose Multiplatform...",
    "link": "https://spring.io/blog/2026/12/31/a-bootiful-podcast-sebastian-aignar",
    "fonte": "Spring Blog",
    "categoria": "dev",
    "data": "2026-12-30T21:00:00-03:00"
-  },
-  {
-   "titulo": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-   "resumo": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-30T19:47:28-03:00"
-  },
-  {
-   "titulo": "Princess Cruises phishing emails use real customer booking data",
-   "resumo": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-   "fonte": "BleepingComputer",
-   "categoria": "seguranca",
-   "data": "2026-12-30T13:31:42-03:00"
-  },
-  {
-   "titulo": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-   "resumo": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
-   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-   "fonte": "GitHub Blog",
-   "categoria": "dev",
-   "data": "2026-12-30T13:00:00-03:00"
   }
  ],
  "fontes_com_erro": []
